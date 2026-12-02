@@ -1,5 +1,7 @@
 # Atelier OS — The Emerald Thread
 
+[View the live publication](https://nishitakacanva-cmd.github.io/) · [Visual audit](VISUAL_AUDIT.md)
+
 A continuous-scroll case study for Farah Khan World × ISDI. Sixty narrative sections connect brand understanding, research, strategy, system structure, design evolution and the detailed Sales experience.
 
 ## Develop
