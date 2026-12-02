@@ -1,0 +1,12 @@
+import {cp,mkdir,writeFile,readFile,rm} from 'node:fs/promises';
+import path from 'node:path';
+const destination=path.resolve('docs');
+const workspace=path.resolve('.');
+if(destination!==path.join(workspace,'docs'))throw Error('Pages target must be the generated docs directory.');
+console.log('Verified generated Pages target:',destination);
+await rm(destination,{recursive:true,force:true});
+await mkdir(destination,{recursive:true});
+await cp('dist','docs',{recursive:true,force:true});
+await writeFile('docs/.nojekyll','');
+await writeFile('docs/404.html',await readFile('dist/index.html'));
+console.log('Prepared GitHub Pages in docs/.');

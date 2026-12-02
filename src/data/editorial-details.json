@@ -1,0 +1,1472 @@
+{
+  "1": {
+    "label": "The project",
+    "kind": "facts",
+    "items": [
+      {
+        "heading": "Farah Khan World",
+        "body": "A connected internal workspace for the people behind the jewellery house."
+      },
+      {
+        "heading": "UI Strategy for Digital Products",
+        "body": "ISDI · 2026. Research, service strategy, product architecture and interface design."
+      },
+      {
+        "heading": "The team",
+        "body": "Fiza Ali, Anagha Shetty, Hetvi Mehta, Sanskruti Vispute, Nishita Bajaj and Arushi Dekate."
+      }
+    ]
+  },
+  "2": {
+    "label": "An illustrative commission",
+    "kind": "sequence",
+    "note": "Illustrative commission.",
+    "items": [
+      {
+        "heading": "Client",
+        "body": "Shares a wish and the personal meaning behind it."
+      },
+      {
+        "heading": "Sales",
+        "body": "Understands the requirement and carries the relationship."
+      },
+      {
+        "heading": "Design",
+        "body": "Interprets the brief and gives the idea form."
+      },
+      {
+        "heading": "Costing",
+        "body": "Brings material and labour inputs into a price."
+      },
+      {
+        "heading": "Sourcing",
+        "body": "Finds the stone that fits the specification."
+      },
+      {
+        "heading": "Production",
+        "body": "Brings the approved piece to life. The promise depends on every handoff."
+      }
+    ]
+  },
+  "3": {
+    "label": "A focused product-design proposal",
+    "kind": "facts",
+    "items": [
+      {
+        "heading": "Client",
+        "body": "Farah Khan World."
+      },
+      {
+        "heading": "Challenge",
+        "body": "Improve cross-team visibility and coordination while keeping luxury service personal."
+      },
+      {
+        "heading": "Design coverage",
+        "body": "Two fully designed Sales roles, supported by ten departmental and leadership overview screens."
+      },
+      {
+        "heading": "Deliverables",
+        "body": "Research, strategy, shared-record architecture, an interface system and prototype draft."
+      }
+    ]
+  },
+  "4": {
+    "label": "The house in context",
+    "kind": "timeline",
+    "items": [
+      {
+        "heading": "2004",
+        "body": "Brand launched."
+      },
+      {
+        "heading": "2008",
+        "body": "Company incorporated."
+      },
+      {
+        "heading": "2013",
+        "body": "Manufacturing unit established."
+      },
+      {
+        "heading": "2026",
+        "body": "Fort flagship opened."
+      },
+      {
+        "heading": "Four pillars",
+        "body": "Nature, architecture, love and ethics inform the founder-led house's artistic expression, rare materials and personal storytelling."
+      }
+    ],
+    "note": "Milestones from the supplied research narrative."
+  },
+  "5": {
+    "label": "Propositions and operating paths",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Public propositions",
+        "body": "Atelier, High Jewellery and Rare by Design describe ways of discovering the house's jewellery."
+      },
+      {
+        "heading": "Everyday luxury Atelier",
+        "body": "Stakeholder-reported starting price: ₹1.3 lakh. Reported lead time: around three weeks."
+      },
+      {
+        "heading": "Bespoke fine jewellery",
+        "body": "Stakeholder-reported starting price: ₹2 lakh. Reported lead time: around 1–1.5 months."
+      },
+      {
+        "heading": "Catalogue structure",
+        "body": "Proposition × product type × collection. This public taxonomy differs from the two principal business lines described in the interview."
+      }
+    ],
+    "note": "Stakeholder-reported starting prices and lead times."
+  },
+  "6": {
+    "label": "How value is created",
+    "kind": "chain",
+    "items": [
+      {
+        "heading": "Partners and resources",
+        "body": "Suppliers, workshops, design expertise and material knowledge; the research also records historical retail collaborators."
+      },
+      {
+        "heading": "Activities",
+        "body": "Design, costing, sourcing, crafting, quality checks, retail and clienteling."
+      },
+      {
+        "heading": "Relationship and value",
+        "body": "Design-led, personalized fine jewellery supported by craftsmanship and personal service."
+      },
+      {
+        "heading": "Channels",
+        "body": "Boutique, website, Instagram, WhatsApp, referrals and assisted selling."
+      },
+      {
+        "heading": "Cost drivers",
+        "body": "Materials, labour and operational coordination. The research does not establish revenue splits or margins."
+      }
+    ]
+  },
+  "7": {
+    "label": "What the benchmark could reveal",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Reference houses",
+        "body": "Zoya, Sabyasachi and Amrapali were public-facing reference points in the team's benchmark work."
+      },
+      {
+        "heading": "Comparison lens",
+        "body": "Luxury positioning, storytelling, product discovery and personalized assistance; similarities, differences, learnings and opportunities."
+      },
+      {
+        "heading": "Design opportunity",
+        "body": "Preserve Farah Khan World's distinctive founder-led relationship while reducing operational friction."
+      }
+    ],
+    "note": "Public-facing benchmark."
+  },
+  "8": {
+    "label": "The research spine",
+    "kind": "timeline",
+    "items": [
+      {
+        "heading": "22 September · Context",
+        "body": "Secondary research established the brand, public touchpoints and questions about the business. Four research passes were consolidated."
+      },
+      {
+        "heading": "24 September · Operations",
+        "body": "The primary stakeholder discussion explored how customer, product, order and management information moves—and where it stops."
+      },
+      {
+        "heading": "Synthesis and definition",
+        "body": "Evidence informed the problem framing and design opportunities."
+      },
+      {
+        "heading": "12 October · Specification",
+        "body": "Product architecture translated requirements into a proposed system."
+      },
+      {
+        "heading": "Design and prototype",
+        "body": "Interface exploration and prototype development made the proposal tangible."
+      }
+    ]
+  },
+  "9": {
+    "label": "The limits of outside-in research",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Visible",
+        "body": "Story-led products, a Shopify storefront, collection and category discovery, enquiry and checkout signals, and the flagship experience."
+      },
+      {
+        "heading": "Not visible",
+        "body": "Lead ownership, CRM, ERP, production, internal reporting and cross-team handoffs remained questions for the business."
+      },
+      {
+        "heading": "Five flows to trace",
+        "body": "Customer, product, order/production, omnichannel and management information."
+      },
+      {
+        "heading": "Evidence convention",
+        "body": "Facts, observations, interpretations, hypotheses and unknowns carry different levels of certainty."
+      }
+    ],
+    "note": "392 catalogue entries was a dated website snapshot, not a stock count."
+  },
+  "10": {
+    "label": "Discovery to assisted purchase",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Discover",
+        "body": "Customers can enter through collections, categories, editorial content, celebrity-led paths, social platforms or the boutique."
+      },
+      {
+        "heading": "Consider",
+        "body": "Research-time pages sometimes showed price-on-request alongside rupee figures and cart controls."
+      },
+      {
+        "heading": "Enquire",
+        "body": "Website contact, social channels and store interactions connect interest to personal assistance."
+      },
+      {
+        "heading": "Internal handoff",
+        "body": "The intended sales pathway and movement of information behind the touchpoints required stakeholder clarification."
+      }
+    ],
+    "note": "Research-time touchpoint observation."
+  },
+  "11": {
+    "label": "24 September 2026 · Operational discussion",
+    "kind": "evidence",
+    "items": [
+      {
+        "heading": "Relationships",
+        "body": "Customer enquiries, client records and follow-up."
+      },
+      {
+        "heading": "Making the piece",
+        "body": "Costing, design iterations, stock, work in progress and vendors."
+      },
+      {
+        "heading": "Running the house",
+        "body": "Reporting, adoption and the coordination between existing systems."
+      },
+      {
+        "heading": "What shifted",
+        "body": "The discussion with Kainaaz Daruwala redirected attention toward everyday operations and disconnected information."
+      }
+    ],
+    "note": "Paraphrased from the documented 24 September stakeholder discussion."
+  },
+  "12": {
+    "label": "Stakeholder-reported operational context",
+    "kind": "metrics",
+    "items": [
+      {
+        "heading": "24–48 hours",
+        "body": "Reported pricing response time."
+      },
+      {
+        "heading": "Approximately 30%",
+        "body": "Reported repeat business; the denominator is not established here."
+      },
+      {
+        "heading": "3–4 iterations",
+        "body": "Typical reported design revisions."
+      },
+      {
+        "heading": "3 weeks / 1–1.5 months",
+        "body": "Reported lead times for Atelier and fine jewellery respectively."
+      },
+      {
+        "heading": "3–4 months",
+        "body": "Typical reported period before vendor rates are reviewed."
+      },
+      {
+        "heading": "5 enquiry channels",
+        "body": "Instagram, website, WhatsApp, phone and store, as reported in the final pitch."
+      }
+    ],
+    "note": "Stakeholder-reported figures."
+  },
+  "13": {
+    "label": "A stakeholder ecology",
+    "kind": "ecology",
+    "items": [
+      {
+        "heading": "Sales and retail",
+        "body": "Primary internal users and the main point of contact for the relationship."
+      },
+      {
+        "heading": "Direct collaborators",
+        "body": "Design, costing, sourcing, production and vendor management contribute information and decisions."
+      },
+      {
+        "heading": "Oversight",
+        "body": "Management and founder visibility support decisions and exceptions."
+      },
+      {
+        "heading": "Later operational exploration",
+        "body": "Marketing, administration and finance-related activities extend the proposed system."
+      },
+      {
+        "heading": "Customer",
+        "body": "The indirect beneficiary of better coordination, rather than the primary application user."
+      }
+    ],
+    "note": "Stakeholder ecology."
+  },
+  "14": {
+    "label": "Sales · A synthesized role profile",
+    "kind": "profile",
+    "items": [
+      {
+        "heading": "The job",
+        "body": "Respond accurately, retain personal context, follow up reliably and communicate delivery commitments."
+      },
+      {
+        "heading": "What comes in",
+        "body": "The enquiry, preferences, approved design, price and progress."
+      },
+      {
+        "heading": "What must leave a trace",
+        "body": "A recorded brief, responsible owner, next action and client update."
+      },
+      {
+        "heading": "The friction",
+        "body": "Fragmented history and manual coordination make the latest reliable answer harder to retrieve."
+      }
+    ],
+    "note": "Synthesized role profile."
+  },
+  "15": {
+    "label": "Different information needs",
+    "kind": "matrix",
+    "items": [
+      {
+        "heading": "Design",
+        "body": "Brief, references, versions and approvals."
+      },
+      {
+        "heading": "Costing",
+        "body": "Complete inputs, rates and pricing authority."
+      },
+      {
+        "heading": "Sourcing",
+        "body": "Stone specifications, options, certificates and expected dates."
+      },
+      {
+        "heading": "Production",
+        "body": "Approved specification, stage, blocker and delivery commitment."
+      },
+      {
+        "heading": "Marketing",
+        "body": "Content, rights, campaign context and source attribution."
+      },
+      {
+        "heading": "Management",
+        "body": "Exceptions, workload and performance information."
+      }
+    ],
+    "note": "Role needs informed the shared system. Detailed flows were developed for Sales; the other ten roles remain overview designs."
+  },
+  "16": {
+    "label": "Synthesized from the interview",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Standard Atelier",
+        "body": "Discover → enquire/check stock → confirm → pay → quality check → dispatch."
+      },
+      {
+        "heading": "Bespoke",
+        "body": "Consultation → brief → design options and revisions → costing/approval → advance → sourcing/production → quality check → delivery and aftercare."
+      },
+      {
+        "heading": "Different rhythms",
+        "body": "The reported lead times differ; revisions and material availability can introduce loops and dependencies."
+      }
+    ],
+    "note": "Synthesized journey; actual order sequence can vary."
+  },
+  "17": {
+    "label": "The reported tool ecology",
+    "kind": "ecology",
+    "items": [
+      {
+        "heading": "Synergix",
+        "body": "Ready stock, pricing, sales and reporting; CRM was being developed."
+      },
+      {
+        "heading": "Shopify",
+        "body": "The customer-facing storefront."
+      },
+      {
+        "heading": "Google Sheets",
+        "body": "Work in progress, client orders and external job workers."
+      },
+      {
+        "heading": "Excel",
+        "body": "Follow-ups and manual consolidation."
+      },
+      {
+        "heading": "Tally",
+        "body": "Accounting."
+      },
+      {
+        "heading": "WhatsApp, calls and email",
+        "body": "Coordination across information that existing systems do not seamlessly share."
+      }
+    ],
+    "note": "Reported tool ecology."
+  },
+  "18": {
+    "label": "A reconstructed service blueprint",
+    "kind": "blueprint",
+    "items": [
+      {
+        "heading": "Frontstage",
+        "body": "The customer shares a requirement and asks for a response; sales holds the personal relationship."
+      },
+      {
+        "heading": "Backstage",
+        "body": "Design, costing, sourcing, production/vendor, quality checks and management contribute to the answer."
+      },
+      {
+        "heading": "Critical transfers",
+        "body": "Enquiry capture, design feedback, quote request, stone delay and production update."
+      },
+      {
+        "heading": "What each handoff carries",
+        "body": "Information created, destination, channel and potential friction—not merely a department name."
+      },
+      {
+        "heading": "Documented dependencies",
+        "body": "Older catalogue prices can require current material inputs; production updates were reported in a head-office sheet."
+      }
+    ],
+    "note": "Reconstructed interview synthesis."
+  },
+  "19": {
+    "label": "Strategic synthesis",
+    "kind": "quadrants",
+    "items": [
+      {
+        "heading": "Strengths",
+        "body": "Artistic identity, founder authority, differentiated propositions and high-touch relationships."
+      },
+      {
+        "heading": "Weaknesses",
+        "body": "Fragmented information, manual tracking, slow responses and complex coordination."
+      },
+      {
+        "heading": "Opportunities",
+        "body": "Shared records, faster visibility and connected channels."
+      },
+      {
+        "heading": "Threats",
+        "body": "Rising expectations, sourcing uncertainty and possible scale constraints."
+      }
+    ],
+    "note": "Strategic synthesis."
+  },
+  "20": {
+    "label": "Rose · Thorn · Bud",
+    "kind": "triptych",
+    "items": [
+      {
+        "heading": "Rose · Preserve",
+        "body": "Personal service, differentiated products, skilled teams and useful existing tools."
+      },
+      {
+        "heading": "Thorn · Address",
+        "body": "Slow pricing, manual leads, fragmented WIP, repeated updates and sourcing uncertainty."
+      },
+      {
+        "heading": "Bud · Explore",
+        "body": "One customer view, lead ownership, shared production status, faster pricing and management visibility."
+      }
+    ],
+    "note": "Opportunity synthesis."
+  },
+  "21": {
+    "label": "The causal design synthesis",
+    "kind": "chain",
+    "items": [
+      {
+        "heading": "Disconnected systems",
+        "body": "Information is dispersed across tools and people."
+      },
+      {
+        "heading": "Missing shared context",
+        "body": "Repeated entry and incomplete visibility increase the need to request updates."
+      },
+      {
+        "heading": "Operational symptoms",
+        "body": "Manual chasing and delayed prices were reported in the stakeholder discussion."
+      },
+      {
+        "heading": "Relationship risk",
+        "body": "Slower responses and uncertain commitments are the potential customer consequences the proposal seeks to address."
+      }
+    ],
+    "note": "Causal design synthesis."
+  },
+  "22": {
+    "label": "The chosen design challenge",
+    "kind": "statement",
+    "items": [
+      {
+        "heading": "Operational context",
+        "body": "Sales and store teams handle enquiries, bespoke briefs, volatile material prices and outsourced production through disconnected tools."
+      },
+      {
+        "heading": "The friction",
+        "body": "Manual follow-ups, reported 24–48-hour price responses and limited work-in-progress visibility."
+      },
+      {
+        "heading": "The design tension",
+        "body": "Make shared context and emerging problems clearer while preserving human judgement and personal communication."
+      }
+    ]
+  },
+  "23": {
+    "label": "A deliberate boundary",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Core context",
+        "body": "Office and Fort store; client, enquiry, quote and piece information, with departmental dependencies."
+      },
+      {
+        "heading": "Detailed design",
+        "body": "Sales Employee and Sales Manager flows across the six sidebar groups."
+      },
+      {
+        "heading": "Overview exploration",
+        "body": "Design, sourcing, production and marketing employee/manager pairs, plus Costing & Pricing and Founder."
+      },
+      {
+        "heading": "Human boundary",
+        "body": "Creative decisions, personal advice and client communication remain with people. Public storefront redesign and wider rollout sit outside the core brief."
+      }
+    ]
+  },
+  "24": {
+    "label": "Research to proposed response",
+    "kind": "traceability",
+    "items": [
+      {
+        "heading": "Scattered client data",
+        "body": "Need: retain relationship context. Proposed response: a unified client profile."
+      },
+      {
+        "heading": "Manual follow-ups",
+        "body": "Need: make responsibility and timing explicit. Proposed response: lead owner, next action and linked tasks."
+      },
+      {
+        "heading": "Pricing delay",
+        "body": "Need: complete inputs and visible requests. Proposed response: structured costing and quote workflows."
+      },
+      {
+        "heading": "Separate WIP updates",
+        "body": "Need: connect operational progress. Proposed response: a linked piece record."
+      },
+      {
+        "heading": "Stone uncertainty",
+        "body": "Need: understand material dependencies. Proposed response: sourcing status and risk visibility."
+      },
+      {
+        "heading": "Reporting consolidation",
+        "body": "Need: decision-ready oversight. Proposed response: role-specific management views."
+      }
+    ],
+    "note": "Research-to-design traceability."
+  },
+  "25": {
+    "label": "Exploration before selection",
+    "kind": "families",
+    "items": [
+      {
+        "heading": "Relationship continuity",
+        "body": "Unified inbox, shared customer profile, lead ownership and follow-up tracking."
+      },
+      {
+        "heading": "Piece-level continuity",
+        "body": "A shared piece view with sourcing and delivery status."
+      },
+      {
+        "heading": "Operational access",
+        "body": "Department-specific dashboards and controlled import workflows."
+      },
+      {
+        "heading": "Recognition in the Sales design",
+        "body": "Quality handoffs, complete records and care are recognized rather than speed or raw sales volume."
+      },
+      {
+        "heading": "Decision lens",
+        "body": "User value, business value, feasibility and alignment with human service provide a way to compare alternatives."
+      }
+    ],
+    "note": "Exploration moved from broad concepts into a focused Sales experience, including Recognition and Import Centre."
+  },
+  "26": {
+    "label": "Dependencies before embellishment",
+    "kind": "layers",
+    "items": [
+      {
+        "heading": "Foundation",
+        "body": "Shared identifiers, role-aware access and reliable records."
+      },
+      {
+        "heading": "Core",
+        "body": "Clients, enquiries, tasks, quotes, design, sourcing and production."
+      },
+      {
+        "heading": "Visibility",
+        "body": "Risks, commitments and manager oversight depend on the quality of those records."
+      },
+      {
+        "heading": "Extensions",
+        "body": "Marketing, delivery/aftercare, invoicing, certificates, leave/cover and controlled imports where approved."
+      },
+      {
+        "heading": "Recognition",
+        "body": "Quality handoffs, complete records and care take precedence over speed or raw sales volume in the supporting Sales design."
+      },
+      {
+        "heading": "Human boundary",
+        "body": "Autonomous creative choices, client recommendations and client chat remain outside the intended automation."
+      }
+    ],
+    "note": "These layers describe dependencies in the proposal. Final design depth is concentrated in the two Sales roles."
+  },
+  "27": {
+    "label": "The product proposition",
+    "kind": "facets",
+    "items": [
+      {
+        "heading": "Connected work",
+        "body": "Client relationships, design decisions, pricing, sourcing, production and operational visibility share a proposed record structure."
+      },
+      {
+        "heading": "Role-aware experience",
+        "body": "Different responsibilities shape what each workspace surfaces."
+      },
+      {
+        "heading": "Human judgement",
+        "body": "The system supports the people delivering luxury; it does not choose the creative or personal response for them."
+      },
+      {
+        "heading": "Intended value",
+        "body": "Continuity of context, clarity of responsibility and earlier visibility of exceptions."
+      }
+    ],
+    "note": "Product proposition."
+  },
+  "28": {
+    "label": "Principles expressed through decisions",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Make action clear",
+        "body": "Surface next actions, responsible owners and due dates rather than decorative analytics."
+      },
+      {
+        "heading": "Keep context shared",
+        "body": "Use linked records and familiar interaction patterns rather than isolated departmental copies."
+      },
+      {
+        "heading": "Respect boundaries",
+        "body": "Show relevant information without exposing every sensitive field to every role."
+      },
+      {
+        "heading": "Make status explicit",
+        "body": "Distinguish versions, approval states and uncertainty instead of hiding them in an ambiguous progress number."
+      },
+      {
+        "heading": "Keep approval human",
+        "body": "Do not auto-decide designs, send unapproved client messages or replace personal advice."
+      }
+    ]
+  },
+  "29": {
+    "label": "Conceptual application architecture",
+    "kind": "layers",
+    "items": [
+      {
+        "heading": "Role and permission layer",
+        "body": "One proposed login experience; responsibilities determine landing page, navigation, visible context and editable fields."
+      },
+      {
+        "heading": "Shared operational core",
+        "body": "Connected records support movement between relationship, piece and departmental work."
+      },
+      {
+        "heading": "Existing sources",
+        "body": "Synergix, Shopify, Tally and spreadsheets remain external sources or integration candidates."
+      },
+      {
+        "heading": "Capture paths",
+        "body": "Manual entry, import-based capture or integration may supply data, subject to verification."
+      }
+    ],
+    "note": "Conceptual architecture, expressed in detailed Sales flows and departmental overview designs."
+  },
+  "30": {
+    "label": "The proposed linked-record model",
+    "kind": "entities",
+    "items": [
+      {
+        "heading": "Client",
+        "body": "Connects to enquiries, quotes, conversations and pieces."
+      },
+      {
+        "heading": "Enquiry and quote",
+        "body": "An enquiry can lead to quotes; a quote can connect to orders or pieces."
+      },
+      {
+        "heading": "Piece",
+        "body": "Links the design brief, versions, approvals, gemstones, stage, commitment and notes."
+      },
+      {
+        "heading": "Tasks and audit entries",
+        "body": "Attach to the relevant record so work and updates retain context."
+      },
+      {
+        "heading": "Department-owned fields",
+        "body": "Teams contribute to shared records rather than maintaining isolated copies."
+      }
+    ],
+    "note": "Proposed linked-record model."
+  },
+  "31": {
+    "label": "Six sidebar groups",
+    "kind": "sitemap",
+    "items": [
+      {
+        "heading": "Workspace",
+        "body": "Dashboard, My Work & Tasks, Risk Radar."
+      },
+      {
+        "heading": "Relationship",
+        "body": "Clients, Enquiries, Appointments, Quotes."
+      },
+      {
+        "heading": "Operations",
+        "body": "Pieces & Orders, Delivery & Aftercare."
+      },
+      {
+        "heading": "Finance",
+        "body": "Invoices & Payments, Certificates."
+      },
+      {
+        "heading": "Management · manager only",
+        "body": "Message templates, Reports & export, Import Centre."
+      },
+      {
+        "heading": "You",
+        "body": "Recognition, Leave & cover, Help."
+      }
+    ]
+  },
+  "32": {
+    "label": "Designed access and responsibility",
+    "kind": "matrix",
+    "items": [
+      {
+        "heading": "Sales Employee · Riya Shah",
+        "body": "Senior Client Associate; personal work, clients and next actions."
+      },
+      {
+        "heading": "Sales Manager · Ananya Mehta",
+        "body": "Team and Team Tasks tabs, alongside the Management pages for templates, reporting and imports."
+      },
+      {
+        "heading": "Shared detail pages",
+        "body": "Client 360, enquiry, quote, piece and invoice records open from relevant lists."
+      },
+      {
+        "heading": "Sensitive fields",
+        "body": "Personal details such as date of birth are treated as restricted information in the design."
+      },
+      {
+        "heading": "Ten overview roles",
+        "body": "Departmental and leadership overviews explore different information needs without implying the same depth of flow design."
+      }
+    ]
+  },
+  "33": {
+    "label": "The handoff model",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Capture and confirm",
+        "body": "Record the enquiry, responsible owner and next action; preserve the brief as the conversation develops."
+      },
+      {
+        "heading": "Design and price",
+        "body": "Reference design decisions and gather complete costing inputs before communicating a quote."
+      },
+      {
+        "heading": "Make and fulfil",
+        "body": "The linked piece connects material, production, quality and delivery context."
+      },
+      {
+        "heading": "Handle exceptions",
+        "body": "A revision, missing input, delayed stone or QC rework needs an owner and a visible next step."
+      }
+    ],
+    "note": "The cross-department sequence is the service concept; the detailed designed flow is Sales."
+  },
+  "34": {
+    "label": "A designed import path",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Map eighteen columns",
+        "body": "Existing log fields map to the client record; Contact becomes the phone field, while date of birth remains private."
+      },
+      {
+        "heading": "Preview the data",
+        "body": "A sample file contains four rows, including one duplicate and errors to review."
+      },
+      {
+        "heading": "Reconcile exceptions",
+        "body": "The design surfaces missing or conflicting information before acceptance."
+      },
+      {
+        "heading": "Keep the source",
+        "body": "Manual capture and imported records retain source context and ownership."
+      }
+    ]
+  },
+  "35": {
+    "label": "From broad exploration to a focused draft",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Stage 1 · Twelve overviews",
+        "body": "Shared layout, blue-to-peach gradients, plum accents and atelieros branding explored the role system together."
+      },
+      {
+        "heading": "Stage 2 · Sales FIRST DRAFT",
+        "body": "The identity changed to Farah Khan World, with Source Serif 4 italic headings, a plum outer frame and patterned teal header."
+      },
+      {
+        "heading": "What the draft tested",
+        "body": "A fixed workspace shell, role-aware navigation, daily priorities and the relationship between overview and detail."
+      }
+    ],
+    "note": "The ten non-Sales roles retain the Stage 1 overview level."
+  },
+  "36": {
+    "label": "Stage 3 · Testing the frame",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Header explorations",
+        "body": "Around twelve tests compared imagery, colour, framing and the balance of expressive detail with interface information."
+      },
+      {
+        "heading": "Founder-led direction",
+        "body": "Warm orange #D8965D replaced the earlier plum/maroon frame."
+      },
+      {
+        "heading": "What stayed",
+        "body": "The teal patterned header and Source Serif 4 character connected the working interface to the house."
+      },
+      {
+        "heading": "What the team refined",
+        "body": "Icon selection, visual density, contrast and the balance between imagery and functional controls."
+      }
+    ]
+  },
+  "37": {
+    "label": "Stage 4 · The selected language",
+    "kind": "materials",
+    "items": [
+      {
+        "heading": "Product accent",
+        "body": "The final Sales direction uses warm orange #D8965D. Earlier plum/maroon belongs to the development story."
+      },
+      {
+        "heading": "Original green print",
+        "body": "The authentic Figma header pattern carries the architectural rhythm of the interface."
+      },
+      {
+        "heading": "Editorial palette",
+        "body": "Ivory, deep teal and warm orange give the case study its own reading environment."
+      },
+      {
+        "heading": "Sourced motif references",
+        "body": "Credited Indian textile and botanical patterns add subtle publication texture. The authentic header print anchors the product connection; screenshots retain their original artwork."
+      }
+    ]
+  },
+  "38": {
+    "label": "Typography with different jobs",
+    "kind": "specimens",
+    "items": [
+      {
+        "heading": "Display and character",
+        "body": "Source Serif 4, including the italic headings introduced in the Sales draft."
+      },
+      {
+        "heading": "Interface clarity",
+        "body": "Poppins for body copy, controls and supporting information."
+      },
+      {
+        "heading": "Reading order",
+        "body": "Priorities and primary actions lead; detailed records and metadata follow."
+      },
+      {
+        "heading": "Colour roles",
+        "body": "The final Sales orange #D8965D is a product choice. The publication palette is an editorial system around the unmodified interface."
+      }
+    ]
+  },
+  "39": {
+    "label": "A vocabulary for the Sales experience",
+    "kind": "specimens",
+    "items": [
+      {
+        "heading": "Move and act",
+        "body": "Navigation, buttons, tabs and input controls retain a consistent structure."
+      },
+      {
+        "heading": "Read and compare",
+        "body": "Tables, cards, charts and linked records support different scanning needs."
+      },
+      {
+        "heading": "Understand state",
+        "body": "Task stages, quote states, alerts, progress and empty states communicate what happens next."
+      },
+      {
+        "heading": "Retain context",
+        "body": "Client rows, task cards, approval history and piece references connect an action to the relationship."
+      }
+    ]
+  },
+  "40": {
+    "label": "AI contribution and human direction",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Interview and research",
+        "body": "Gemini documented the 24 September conversation; the team ran the interview and reviewed notes and source figures."
+      },
+      {
+        "heading": "Synthesis and wireframes",
+        "body": "AI supported draft personas, moodboards, feature ideas and early layouts. The team selected the directions and built the structure."
+      },
+      {
+        "heading": "Prototype draft",
+        "body": "A long prompt produced the first working draft; the team reviewed and refined the design."
+      },
+      {
+        "heading": "Team decisions",
+        "body": "The twelve-role exploration, header tests, patterned teal header and move to orange were human design decisions."
+      },
+      {
+        "heading": "Product boundary",
+        "body": "Operational assistance—such as reminders, reports and rate-based pricing—supports staff. Creative choices, recommendations to clients and client conversations remain human."
+      }
+    ]
+  },
+  "41": {
+    "label": "The final Sales experience",
+    "kind": "feature",
+    "items": [
+      {
+        "heading": "Sales Employee",
+        "body": "Riya Shah, Senior Client Associate: own work, relationship context and next actions."
+      },
+      {
+        "heading": "Sales Manager",
+        "body": "Ananya Mehta: team visibility, decisions, exceptions and management tools."
+      },
+      {
+        "heading": "A broader service model",
+        "body": "Ten additional role overviews show how design, sourcing, production, marketing, costing and leadership relate to the work."
+      }
+    ]
+  },
+  "42": {
+    "label": "Two full designs. Ten overviews.",
+    "kind": "roles",
+    "items": [
+      {
+        "heading": "Sales · Full flows",
+        "body": "Riya Shah, Sales Employee / Senior Client Associate; Ananya Mehta, Sales Manager."
+      },
+      {
+        "heading": "Design · Overviews",
+        "body": "Priya Desai, Design Employee; Meera Kapoor, Design Manager."
+      },
+      {
+        "heading": "Sourcing · Overviews",
+        "body": "Arjun Patel, Sourcing Employee; Kavita Nair, Sourcing Manager."
+      },
+      {
+        "heading": "Production · Overviews",
+        "body": "Vikram Singh, Production Employee; Suresh Rao, Production Manager."
+      },
+      {
+        "heading": "Marketing · Overviews",
+        "body": "Tara Joshi, Marketing Employee; Rohan Verma, Marketing Manager."
+      },
+      {
+        "heading": "Costing and leadership · Overviews",
+        "body": "Vikas Menon, Costing & Pricing; Farah Khan Ali, Founder."
+      }
+    ],
+    "note": "Names identify the supplied designed/demo states, not evidence of real staff accounts."
+  },
+  "43": {
+    "label": "The sales dashboard's reading order",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Workload at a glance",
+        "body": "Overdue follow-ups, due today, new enquiries and quotes to action establish immediate priorities."
+      },
+      {
+        "heading": "Work and commitments",
+        "body": "Tasks and appointments place the next action beside its timing."
+      },
+      {
+        "heading": "Relationship pipeline",
+        "body": "Enquiry overview and quote/piece information connect daily work to active relationships."
+      },
+      {
+        "heading": "Quick actions",
+        "body": "Create an enquiry, consultation note, appointment or follow-up; request a quote or view client history."
+      }
+    ],
+    "note": "Designed Sales overview."
+  },
+  "44": {
+    "label": "Task anatomy",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "A scannable record",
+        "body": "Owner, department, due date, priority, status and linked enquiry or piece identify what matters."
+      },
+      {
+        "heading": "List view",
+        "body": "Supports scanning and comparison of deadlines and responsibilities."
+      },
+      {
+        "heading": "Board view",
+        "body": "Groups work by visible state: Open, In Progress, Awaiting Approval and Done in EA2."
+      },
+      {
+        "heading": "Context stays attached",
+        "body": "Links to relevant work make a task more meaningful than an isolated reminder."
+      }
+    ],
+    "note": "Designed list and board states."
+  },
+  "45": {
+    "label": "Five risk groups in the designed demo state",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Overdue · 6",
+        "body": "Pieces shown beyond their commitment in the sample screen."
+      },
+      {
+        "heading": "At Risk · 2",
+        "body": "Sample pieces flagged as at risk."
+      },
+      {
+        "heading": "Watch · 5",
+        "body": "Sample pieces needing attention; the Emerald Halo Ring for Aisha Mehta is with Design, owned by Design, with 15 December marked Estimated."
+      },
+      {
+        "heading": "On Track · 0",
+        "body": "No sample pieces appear in this group in the captured state."
+      },
+      {
+        "heading": "No Commitment · 2",
+        "body": "Pieces without a date remain visible rather than disappearing from the radar."
+      },
+      {
+        "heading": "A date is not always a promise",
+        "body": "Each row pairs piece and client with current team, owner and a Confirmed or Estimated date. Clear reasons and ownership support the personal follow-up."
+      }
+    ],
+    "note": "Designed demo state: 15 sample pieces. Counts describe the interface example, not business performance."
+  },
+  "46": {
+    "label": "Retrieve before recapturing",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Directory context",
+        "body": "Client type, city, priority, last interaction and next follow-up support retrieval."
+      },
+      {
+        "heading": "Search and filters",
+        "body": "The designed directory makes relevant relationships easier to locate before adding another record."
+      },
+      {
+        "heading": "Add client",
+        "body": "Essential contact context and source sit alongside preferences and optional details."
+      },
+      {
+        "heading": "Progressive capture",
+        "body": "Long forms can discourage clients; capture what is needed now and leave unknown optional information for later."
+      },
+      {
+        "heading": "Sensitive fields",
+        "body": "Date of birth and other personal details require appropriate access boundaries."
+      }
+    ],
+    "note": "Designed Sales client directory and capture form."
+  },
+  "47": {
+    "label": "The shared client profile",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Identity and preferences",
+        "body": "Relationship context appears before deeper operational detail."
+      },
+      {
+        "heading": "Linked work",
+        "body": "Active enquiries, appointments, quotes, pieces and design approvals connect the conversation to its work."
+      },
+      {
+        "heading": "History",
+        "body": "Notes and activity history are intended to retain the context of previous interactions."
+      },
+      {
+        "heading": "Actions in context",
+        "body": "Create an enquiry, note, appointment or quote request without losing the client relationship."
+      }
+    ],
+    "note": "Client 360 is a shared detail design within the full Sales flows."
+  },
+  "48": {
+    "label": "The designed enquiry lifecycle",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Capture the requirement",
+        "body": "Channel, jewellery interest, requirement, occasion, budget and business line describe what is known."
+      },
+      {
+        "heading": "Assign responsibility",
+        "body": "Owner, follow-up date and next action connect the enquiry to someone who can move it forward."
+      },
+      {
+        "heading": "Begin the conversation",
+        "body": "New → Contacted → Consultation → Brief Confirmed."
+      },
+      {
+        "heading": "Reach a decision",
+        "body": "Quote Requested → Quote Shared → Decision Pending → Converted/Lost."
+      },
+      {
+        "heading": "Preserve the history",
+        "body": "The stage bar provides orientation; stage history records the progression."
+      }
+    ]
+  },
+  "49": {
+    "label": "Support for a personal response",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Appointments",
+        "body": "Client context, time, location or channel, purpose and follow-up sit together."
+      },
+      {
+        "heading": "Staff-written templates",
+        "body": "WhatsApp follow-up, quote-ready and stone-delay examples help staff begin a relevant message."
+      },
+      {
+        "heading": "Human review",
+        "body": "A staff member fills in and sends each template, following the founder’s boundary against automated client chat."
+      }
+    ]
+  },
+  "50": {
+    "label": "Sales quote flow and costing overview",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Request complete inputs",
+        "body": "Sales captures requirements so missing information is visible before a quote is prepared."
+      },
+      {
+        "heading": "Retain accountability",
+        "body": "The quote record shows revision, prepared by, approved by and validity."
+      },
+      {
+        "heading": "Follow the decision",
+        "body": "Accepted, rejected and expired designed states make the quote’s status explicit."
+      },
+      {
+        "heading": "Separate the cost parts",
+        "body": "The Costing & Pricing overview shows stone, metal and labour inputs, reflecting the need to revisit changing rates."
+      },
+      {
+        "heading": "Respond with context",
+        "body": "The research reports 24–48-hour pricing responses; the design brings the request and review context together."
+      }
+    ],
+    "note": "Sales is designed in full; Costing & Pricing is an overview design."
+  },
+  "51": {
+    "label": "Design · Stage 1 overview exploration",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Employee perspective",
+        "body": "Briefs, assigned work, requested changes and missing fields."
+      },
+      {
+        "heading": "Manager perspective",
+        "body": "Queues, internal review, client approvals and decision needs."
+      },
+      {
+        "heading": "Service connection",
+        "body": "Versions, references and approvals are intended to retain the accepted design as the work passes between teams."
+      },
+      {
+        "heading": "Research link",
+        "body": "The stakeholder reported three to four typical design iterations, making continuity more useful than automated creative choice."
+      }
+    ],
+    "note": "Two overview screens; the detailed flows in this project are Sales Employee and Sales Manager."
+  },
+  "52": {
+    "label": "Sourcing · Stage 1 overview exploration",
+    "kind": "chain",
+    "items": [
+      {
+        "heading": "Employee perspective",
+        "body": "Open requests, delayed items, missing specifications and pending certificates."
+      },
+      {
+        "heading": "Manager perspective",
+        "body": "Dependencies, supplier options, comparisons and approvals."
+      },
+      {
+        "heading": "Service connection",
+        "body": "Stone specification and expected availability relate to a particular piece and delivery commitment."
+      },
+      {
+        "heading": "Research link",
+        "body": "Gemstone uniqueness and colour expectations make the choice of an alternative a human decision."
+      }
+    ],
+    "note": "Two overview screens supporting the wider service concept."
+  },
+  "53": {
+    "label": "Production · Stage 1 overview exploration",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Employee perspective",
+        "body": "Assigned jobs, due dates, blockers, working specification and task updates."
+      },
+      {
+        "heading": "Manager perspective",
+        "body": "Work-in-progress ageing, at-risk pieces, overdue work and QC rework."
+      },
+      {
+        "heading": "Service connection",
+        "body": "A linked piece is intended to retain stage changes and notes across the handoff."
+      },
+      {
+        "heading": "Research link",
+        "body": "External workshop follow-ups were reported through head-office Google Sheets."
+      }
+    ],
+    "note": "Two overview screens supporting the wider service concept."
+  },
+  "54": {
+    "label": "The piece record in the Sales flow",
+    "kind": "anatomy",
+    "items": [
+      {
+        "heading": "Relationship and quote",
+        "body": "The client, linked quote and brief provide the origin of the work."
+      },
+      {
+        "heading": "Design and material context",
+        "body": "The piece retains the relevant approved design and stone requirements."
+      },
+      {
+        "heading": "Stage and notes",
+        "body": "Status, working updates and blockers provide context for Sales."
+      },
+      {
+        "heading": "Commitment",
+        "body": "Estimated and confirmed dates remain visibly different."
+      },
+      {
+        "heading": "Shared-record concept",
+        "body": "Department-owned information supports the same piece history in the wider service model."
+      }
+    ]
+  },
+  "55": {
+    "label": "Supporting flows in the Sales design",
+    "kind": "modules",
+    "items": [
+      {
+        "heading": "Delivery & Aftercare",
+        "body": "Fulfilment and service history stay connected to the relationship."
+      },
+      {
+        "heading": "Invoices & Payments",
+        "body": "Finance views provide status; an invoice design includes Print / save PDF."
+      },
+      {
+        "heading": "Certificates",
+        "body": "Document status sits within the Finance group alongside payment information."
+      },
+      {
+        "heading": "Leave & cover",
+        "body": "The You group brings personal support and responsibility continuity together."
+      }
+    ]
+  },
+  "56": {
+    "label": "Marketing · Stage 1 overview exploration",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Employee perspective",
+        "body": "Content tasks, publishing dates, pending approval and rights gaps."
+      },
+      {
+        "heading": "Manager perspective",
+        "body": "Launch readiness, approval queues, campaign tracking and tagged enquiries."
+      },
+      {
+        "heading": "Service connection",
+        "body": "Rights and readiness make publishing dependencies explicit."
+      },
+      {
+        "heading": "Research link",
+        "body": "Consistent source capture creates the basis for learning about campaign-related enquiries."
+      }
+    ],
+    "note": "Two overview screens supporting the wider service concept."
+  },
+  "57": {
+    "label": "Oversight at different levels of completion",
+    "kind": "comparison",
+    "items": [
+      {
+        "heading": "Sales Manager · Full flow",
+        "body": "Team and Team Tasks, unassigned leads, follow-ups, quotes and exceptions."
+      },
+      {
+        "heading": "Management pages",
+        "body": "Message templates, Reports & export and Import Centre are manager-only groups in the supplied route map."
+      },
+      {
+        "heading": "Department managers · Overviews",
+        "body": "Design, sourcing, production and marketing explore queues, approvals, workload and exceptions."
+      },
+      {
+        "heading": "Founder · Overview",
+        "body": "A house-wide perspective on risk, sourcing delays, approvals and active pieces."
+      },
+      {
+        "heading": "Decision-ready information",
+        "body": "Metrics need a clear timeframe, meaning and relevant action; sample figures demonstrate the designed state."
+      }
+    ]
+  },
+  "58": {
+    "label": "An illustrative connected commission",
+    "kind": "sequence",
+    "items": [
+      {
+        "heading": "Sales",
+        "body": "Captures a returning client's request and records the next action."
+      },
+      {
+        "heading": "Design",
+        "body": "Retains brief, versions and approvals."
+      },
+      {
+        "heading": "Costing",
+        "body": "Reviews the inputs needed for a quote."
+      },
+      {
+        "heading": "Sourcing",
+        "body": "Tracks the specified stone and its dependencies."
+      },
+      {
+        "heading": "Production",
+        "body": "Makes a blocker and its effect on the commitment visible."
+      },
+      {
+        "heading": "Sales and manager",
+        "body": "Sales reviews the commitment and personally follows up; the manager sees the relevant exception."
+      }
+    ],
+    "note": "Illustrative service storyboard using detailed Sales designs and departmental overview screens."
+  },
+  "59": {
+    "label": "Sales first, then the wider handoffs",
+    "kind": "evaluation",
+    "items": [
+      {
+        "heading": "Retrieve context",
+        "body": "Observe how Sales finds a returning client’s history and the relevant piece status."
+      },
+      {
+        "heading": "Revise a quote",
+        "body": "Test whether the version, preparer, approval and validity remain understandable."
+      },
+      {
+        "heading": "Interpret a commitment",
+        "body": "Check whether Confirmed, Estimated and No Commitment lead to an appropriate next action."
+      },
+      {
+        "heading": "Validate the handoffs",
+        "body": "Review the proposed Design, Costing, Sourcing and Production connections with those teams."
+      },
+      {
+        "heading": "Establish a pilot baseline",
+        "body": "Agree measures for turnaround, duplicate entry, ownership and adoption before assessing change."
+      }
+    ],
+    "note": "Proposed validation plan."
+  },
+  "60": {
+    "label": "What the proposal stands for",
+    "kind": "closing",
+    "items": [
+      {
+        "heading": "Shared information",
+        "body": "Retain the context that connects a relationship to the work behind a jewel."
+      },
+      {
+        "heading": "Clear ownership",
+        "body": "Make responsibility and the next action visible through handoffs."
+      },
+      {
+        "heading": "Human judgement",
+        "body": "Keep craft, creative decisions and client relationships in human hands."
+      },
+      {
+        "heading": "Farah Khan World × ISDI",
+        "body": "A design exploration that continues through validation."
+      }
+    ]
+  }
+}

@@ -1,0 +1,927 @@
+{
+  "/assets/brand/aayat-visual-language.jpg": {
+    "preview": "/assets/derived/previews/brand--aayat-visual-language.webp",
+    "width": 800,
+    "height": 860
+  },
+  "/assets/brand/figma_652-15200_brand-monogram-original.png": {
+    "preview": "/assets/derived/previews/brand--figma_652-15200_brand-monogram-original.webp",
+    "width": 344,
+    "height": 344
+  },
+  "/assets/brand/pitch/atelier-rings.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--atelier-rings.webp",
+    "width": 750,
+    "height": 484
+  },
+  "/assets/brand/pitch/campaign-diamonds.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-diamonds.webp",
+    "width": 365,
+    "height": 547
+  },
+  "/assets/brand/pitch/campaign-gold.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-gold.webp",
+    "width": 714,
+    "height": 448
+  },
+  "/assets/brand/pitch/campaign-high-jewellery.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-high-jewellery.webp",
+    "width": 1018,
+    "height": 1363
+  },
+  "/assets/brand/pitch/campaign-night.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-night.webp",
+    "width": 335,
+    "height": 597
+  },
+  "/assets/brand/pitch/campaign-noir.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-noir.webp",
+    "width": 1155,
+    "height": 1354
+  },
+  "/assets/brand/pitch/campaign-rings.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-rings.webp",
+    "width": 473,
+    "height": 702
+  },
+  "/assets/brand/pitch/campaign-ruby.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-ruby.webp",
+    "width": 375,
+    "height": 665
+  },
+  "/assets/brand/pitch/campaign-statement.png": {
+    "preview": "/assets/derived/previews/brand--pitch--campaign-statement.webp",
+    "width": 534,
+    "height": 572
+  },
+  "/assets/brand/pitch/emerald-detail.png": {
+    "preview": "/assets/derived/previews/brand--pitch--emerald-detail.webp",
+    "width": 192,
+    "height": 192
+  },
+  "/assets/brand/pitch/emerald-macro.png": {
+    "preview": "/assets/derived/previews/brand--pitch--emerald-macro.webp",
+    "width": 714,
+    "height": 448
+  },
+  "/assets/brand/pitch/farah-at-work.png": {
+    "preview": "/assets/derived/previews/brand--pitch--farah-at-work.webp",
+    "width": 530,
+    "height": 654
+  },
+  "/assets/brand/pitch/farah-portrait.png": {
+    "preview": "/assets/derived/previews/brand--pitch--farah-portrait.webp",
+    "width": 1196,
+    "height": 1311
+  },
+  "/assets/brand/pitch/fort-store.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--fort-store.webp",
+    "width": 830,
+    "height": 1298
+  },
+  "/assets/brand/pitch/gemstone-craft.png": {
+    "preview": "/assets/derived/previews/brand--pitch--gemstone-craft.webp",
+    "width": 600,
+    "height": 600
+  },
+  "/assets/brand/pitch/high-jewellery.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--high-jewellery.webp",
+    "width": 750,
+    "height": 484
+  },
+  "/assets/brand/pitch/naturalia-banner.png": {
+    "preview": "/assets/derived/previews/brand--pitch--naturalia-banner.webp",
+    "width": 1260,
+    "height": 395
+  },
+  "/assets/brand/pitch/presentation-pattern.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--presentation-pattern.webp",
+    "width": 1512,
+    "height": 851
+  },
+  "/assets/brand/pitch/rare-by-design.jpg": {
+    "preview": "/assets/derived/previews/brand--pitch--rare-by-design.webp",
+    "width": 701,
+    "height": 452
+  },
+  "/assets/brand/pitch/rings-macro.png": {
+    "preview": "/assets/derived/previews/brand--pitch--rings-macro.webp",
+    "width": 1400,
+    "height": 438
+  },
+  "/assets/brand/pitch/royal-flair-banner.png": {
+    "preview": "/assets/derived/previews/brand--pitch--royal-flair-banner.webp",
+    "width": 1260,
+    "height": 395
+  },
+  "/assets/brand/royal-bloom-craft.png": {
+    "preview": "/assets/derived/previews/brand--royal-bloom-craft.webp",
+    "width": 960,
+    "height": 1080
+  },
+  "/assets/brand/royal-bloom.png": {
+    "preview": "/assets/derived/previews/brand--royal-bloom.webp",
+    "width": 900,
+    "height": 900
+  },
+  "/assets/explorations/colour-system-source-page-01.png": {
+    "preview": "/assets/derived/previews/explorations--colour-system-source-page-01.webp",
+    "width": 1051,
+    "height": 2400
+  },
+  "/assets/explorations/initial-01-sales-employee-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-01-sales-employee-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-02-sales-manager-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-02-sales-manager-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-03-design-employee-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-03-design-employee-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-04-design-manager-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-04-design-manager-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-05-sourcing-employee-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-05-sourcing-employee-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-06-sourcing-manager-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-06-sourcing-manager-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-07-production-employee-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-07-production-employee-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-08-production-manager-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-08-production-manager-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-09-marketing-employee-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-09-marketing-employee-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-10-marketing-manager-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-10-marketing-manager-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-11-costing-pricing-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-11-costing-pricing-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/initial-12-founder-overview.png": {
+    "preview": "/assets/derived/previews/explorations--initial-12-founder-overview.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/explorations/stage-02-sales-first-draft.jpg": {
+    "preview": "/assets/derived/previews/explorations--stage-02-sales-first-draft.webp",
+    "width": 605,
+    "height": 484
+  },
+  "/assets/explorations/typography-source-page-01.png": {
+    "preview": "/assets/derived/previews/explorations--typography-source-page-01.webp",
+    "width": 1512,
+    "height": 2274
+  },
+  "/assets/figma/figma_237-6923_sales-employee_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6923_sales-employee_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6929_sales-manager_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6929_sales-manager_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6935_design-employee_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6935_design-employee_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6941_design-manager_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6941_design-manager_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6947_sourcing-employee_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6947_sourcing-employee_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6953_sourcing-manager_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6953_sourcing-manager_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6959_production-employee_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6959_production-employee_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6965_production-manager_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6965_production-manager_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6971_marketing-employee_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6971_marketing-employee_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6977_marketing-manager_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6977_marketing-manager_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6983_costing-pricing_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6983_costing-pricing_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_237-6989_founder_overview_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_237-6989_founder_overview_v01@2x.webp",
+    "width": 1512,
+    "height": 982
+  },
+  "/assets/figma/figma_265-12192_capture-enquiry_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_265-12192_capture-enquiry_v01@2x.webp",
+    "width": 1512,
+    "height": 1671
+  },
+  "/assets/figma/figma_401-14913_sales-employee_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_401-14913_sales-employee_v01@2x.webp",
+    "width": 1512,
+    "height": 1971
+  },
+  "/assets/figma/figma_558-22443_tasks_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_558-22443_tasks_v01@2x.webp",
+    "width": 1512,
+    "height": 1288
+  },
+  "/assets/figma/figma_652-15081_client-profile_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_652-15081_client-profile_v01@2x.webp",
+    "width": 1512,
+    "height": 1833
+  },
+  "/assets/figma/figma_652-16357_risk-radar_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_652-16357_risk-radar_v01@2x.webp",
+    "width": 1512,
+    "height": 1898
+  },
+  "/assets/figma/figma_776-30910_quotes_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_776-30910_quotes_v01@2x.webp",
+    "width": 1512,
+    "height": 1289
+  },
+  "/assets/figma/figma_788-29446_piece-record_v01@2x.png": {
+    "preview": "/assets/derived/previews/figma--figma_788-29446_piece-record_v01@2x.webp",
+    "width": 1512,
+    "height": 1984
+  },
+  "/assets/research/ea2-p03-brand-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p03-brand-01.webp",
+    "width": 1280,
+    "height": 1406
+  },
+  "/assets/research/ea2-p05-problem-statement-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p05-problem-statement-01.webp",
+    "width": 1280,
+    "height": 589
+  },
+  "/assets/research/ea2-p07-stakeholder-map-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p07-stakeholder-map-01.webp",
+    "width": 1280,
+    "height": 1235
+  },
+  "/assets/research/ea2-p09-information-architecture-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p09-information-architecture-01.webp",
+    "width": 1512,
+    "height": 728
+  },
+  "/assets/research/ea2-p10-workflow-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p10-workflow-01.webp",
+    "width": 1512,
+    "height": 1221
+  },
+  "/assets/research/ea2-p11-workflow-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p11-workflow-01.webp",
+    "width": 1512,
+    "height": 340
+  },
+  "/assets/research/ea2-p12-workflow-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p12-workflow-01.webp",
+    "width": 1156,
+    "height": 1983
+  },
+  "/assets/research/ea2-p12-workflow-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p12-workflow-02.webp",
+    "width": 647,
+    "height": 2733
+  },
+  "/assets/research/ea2-p14-color-system-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p14-color-system-01.webp",
+    "width": 1280,
+    "height": 2924
+  },
+  "/assets/research/ea2-p16-typography-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p16-typography-01.webp",
+    "width": 1024,
+    "height": 1540
+  },
+  "/assets/research/ea2-p18-sidebar-components-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p18-sidebar-components-01.webp",
+    "width": 1512,
+    "height": 432
+  },
+  "/assets/research/ea2-p19-client-table-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p19-client-table-01.webp",
+    "width": 1343,
+    "height": 1301
+  },
+  "/assets/research/ea2-p20-client-table-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p20-client-table-01.webp",
+    "width": 1512,
+    "height": 1079
+  },
+  "/assets/research/ea2-p21-components-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-01.webp",
+    "width": 1512,
+    "height": 388
+  },
+  "/assets/research/ea2-p21-components-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-02.webp",
+    "width": 472,
+    "height": 292
+  },
+  "/assets/research/ea2-p21-components-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-03.webp",
+    "width": 570,
+    "height": 583
+  },
+  "/assets/research/ea2-p21-components-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-04.webp",
+    "width": 360,
+    "height": 1170
+  },
+  "/assets/research/ea2-p21-components-05.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-05.webp",
+    "width": 508,
+    "height": 278
+  },
+  "/assets/research/ea2-p21-components-06.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-06.webp",
+    "width": 184,
+    "height": 53
+  },
+  "/assets/research/ea2-p21-components-07.png": {
+    "preview": "/assets/derived/previews/research--ea2-p21-components-07.webp",
+    "width": 396,
+    "height": 542
+  },
+  "/assets/research/ea2-p22-tasks-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p22-tasks-01.webp",
+    "width": 1512,
+    "height": 678
+  },
+  "/assets/research/ea2-p23-task-list-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p23-task-list-01.webp",
+    "width": 1512,
+    "height": 583
+  },
+  "/assets/research/ea2-p23-task-list-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p23-task-list-02.webp",
+    "width": 1512,
+    "height": 128
+  },
+  "/assets/research/ea2-p24-buttons-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p24-buttons-01.webp",
+    "width": 1512,
+    "height": 598
+  },
+  "/assets/research/ea2-p25-file-icons-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p25-file-icons-01.webp",
+    "width": 896,
+    "height": 1158
+  },
+  "/assets/research/ea2-p25-file-icons-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p25-file-icons-02.webp",
+    "width": 1162,
+    "height": 1163
+  },
+  "/assets/research/ea2-p26-alerts-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p26-alerts-01.webp",
+    "width": 1280,
+    "height": 522
+  },
+  "/assets/research/ea2-p26-alerts-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p26-alerts-02.webp",
+    "width": 1451,
+    "height": 551
+  },
+  "/assets/research/ea2-p27-logos-sliders-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p27-logos-sliders-01.webp",
+    "width": 1152,
+    "height": 625
+  },
+  "/assets/research/ea2-p27-logos-sliders-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p27-logos-sliders-02.webp",
+    "width": 1152,
+    "height": 600
+  },
+  "/assets/research/ea2-p27-logos-sliders-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p27-logos-sliders-03.webp",
+    "width": 1033,
+    "height": 317
+  },
+  "/assets/research/ea2-p27-logos-sliders-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p27-logos-sliders-04.webp",
+    "width": 1033,
+    "height": 317
+  },
+  "/assets/research/ea2-p27-logos-sliders-05.png": {
+    "preview": "/assets/derived/previews/research--ea2-p27-logos-sliders-05.webp",
+    "width": 1024,
+    "height": 479
+  },
+  "/assets/research/ea2-p28-controls-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p28-controls-01.webp",
+    "width": 1512,
+    "height": 766
+  },
+  "/assets/research/ea2-p30-iconography-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p30-iconography-01.webp",
+    "width": 1505,
+    "height": 1469
+  },
+  "/assets/research/ea2-p32-charts-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p32-charts-01.webp",
+    "width": 1259,
+    "height": 586
+  },
+  "/assets/research/ea2-p32-charts-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p32-charts-02.webp",
+    "width": 1258,
+    "height": 586
+  },
+  "/assets/research/ea2-p32-charts-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p32-charts-03.webp",
+    "width": 1259,
+    "height": 586
+  },
+  "/assets/research/ea2-p32-charts-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p32-charts-04.webp",
+    "width": 1258,
+    "height": 586
+  },
+  "/assets/research/ea2-p33-charts-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p33-charts-01.webp",
+    "width": 1258,
+    "height": 586
+  },
+  "/assets/research/ea2-p33-charts-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p33-charts-02.webp",
+    "width": 1258,
+    "height": 586
+  },
+  "/assets/research/ea2-p33-charts-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p33-charts-03.webp",
+    "width": 1258,
+    "height": 586
+  },
+  "/assets/research/ea2-p33-charts-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p33-charts-04.webp",
+    "width": 1259,
+    "height": 586
+  },
+  "/assets/research/ea2-p34-charts-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p34-charts-01.webp",
+    "width": 1268,
+    "height": 660
+  },
+  "/assets/research/ea2-p34-charts-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p34-charts-02.webp",
+    "width": 1268,
+    "height": 660
+  },
+  "/assets/research/ea2-p34-charts-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p34-charts-03.webp",
+    "width": 1268,
+    "height": 595
+  },
+  "/assets/research/ea2-p34-charts-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p34-charts-04.webp",
+    "width": 1056,
+    "height": 550
+  },
+  "/assets/research/ea2-p35-charts-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-01.webp",
+    "width": 620,
+    "height": 682
+  },
+  "/assets/research/ea2-p35-charts-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-02.webp",
+    "width": 620,
+    "height": 682
+  },
+  "/assets/research/ea2-p35-charts-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-03.webp",
+    "width": 620,
+    "height": 682
+  },
+  "/assets/research/ea2-p35-charts-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-04.webp",
+    "width": 620,
+    "height": 682
+  },
+  "/assets/research/ea2-p35-charts-05.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-05.webp",
+    "width": 731,
+    "height": 591
+  },
+  "/assets/research/ea2-p35-charts-06.png": {
+    "preview": "/assets/derived/previews/research--ea2-p35-charts-06.webp",
+    "width": 731,
+    "height": 591
+  },
+  "/assets/research/ea2-p36-widgets-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-01.webp",
+    "width": 456,
+    "height": 527
+  },
+  "/assets/research/ea2-p36-widgets-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-02.webp",
+    "width": 436,
+    "height": 410
+  },
+  "/assets/research/ea2-p36-widgets-03.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-03.webp",
+    "width": 544,
+    "height": 510
+  },
+  "/assets/research/ea2-p36-widgets-04.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-04.webp",
+    "width": 544,
+    "height": 512
+  },
+  "/assets/research/ea2-p36-widgets-05.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-05.webp",
+    "width": 532,
+    "height": 528
+  },
+  "/assets/research/ea2-p36-widgets-06.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-06.webp",
+    "width": 532,
+    "height": 528
+  },
+  "/assets/research/ea2-p36-widgets-07.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-07.webp",
+    "width": 544,
+    "height": 280
+  },
+  "/assets/research/ea2-p36-widgets-08.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-08.webp",
+    "width": 544,
+    "height": 280
+  },
+  "/assets/research/ea2-p36-widgets-09.png": {
+    "preview": "/assets/derived/previews/research--ea2-p36-widgets-09.webp",
+    "width": 544,
+    "height": 280
+  },
+  "/assets/research/ea2-p38-sales-dashboard-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p38-sales-dashboard-01.webp",
+    "width": 1210,
+    "height": 1577
+  },
+  "/assets/research/ea2-p38-sales-dashboard-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p38-sales-dashboard-02.webp",
+    "width": 1512,
+    "height": 1660
+  },
+  "/assets/research/ea2-p39-work-overview-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p39-work-overview-01.webp",
+    "width": 1210,
+    "height": 1132
+  },
+  "/assets/research/ea2-p39-work-overview-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p39-work-overview-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p40-work-tasks-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p40-work-tasks-01.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p40-work-tasks-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p40-work-tasks-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p41-work-tasks-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p41-work-tasks-01.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p41-work-tasks-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p41-work-tasks-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p42-work-tasks-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p42-work-tasks-01.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p42-work-tasks-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p42-work-tasks-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p43-risk-radar-clients-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p43-risk-radar-clients-01.webp",
+    "width": 1210,
+    "height": 1519
+  },
+  "/assets/research/ea2-p43-risk-radar-clients-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p43-risk-radar-clients-02.webp",
+    "width": 1210,
+    "height": 1509
+  },
+  "/assets/research/ea2-p44-clients-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p44-clients-01.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p44-clients-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p44-clients-02.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p45-clients-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p45-clients-01.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p45-clients-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p45-clients-02.webp",
+    "width": 1210,
+    "height": 1149
+  },
+  "/assets/research/ea2-p46-clients-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p46-clients-01.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p46-clients-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p46-clients-02.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p47-client-profile-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p47-client-profile-01.webp",
+    "width": 1210,
+    "height": 1467
+  },
+  "/assets/research/ea2-p47-client-profile-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p47-client-profile-02.webp",
+    "width": 1512,
+    "height": 1148
+  },
+  "/assets/research/ea2-p48-client-profile-tabs-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p48-client-profile-tabs-01.webp",
+    "width": 1210,
+    "height": 919
+  },
+  "/assets/research/ea2-p48-client-profile-tabs-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p48-client-profile-tabs-02.webp",
+    "width": 1210,
+    "height": 919
+  },
+  "/assets/research/ea2-p49-client-profile-preferences-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p49-client-profile-preferences-01.webp",
+    "width": 1512,
+    "height": 570
+  },
+  "/assets/research/ea2-p50-client-profile-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p50-client-profile-01.webp",
+    "width": 1512,
+    "height": 570
+  },
+  "/assets/research/ea2-p51-client-profile-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p51-client-profile-01.webp",
+    "width": 1512,
+    "height": 570
+  },
+  "/assets/research/ea2-p52-my-preferences-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p52-my-preferences-01.webp",
+    "width": 1512,
+    "height": 1156
+  },
+  "/assets/research/ea2-p52-my-preferences-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p52-my-preferences-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p53-my-enquiries-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p53-my-enquiries-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p54-enquiries-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p54-enquiries-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p55-capture-enquiry-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p55-capture-enquiry-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p56-appointments-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p56-appointments-01.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p56-appointments-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p56-appointments-02.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p57-appointments-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p57-appointments-01.webp",
+    "width": 1512,
+    "height": 634
+  },
+  "/assets/research/ea2-p58-quotes-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p58-quotes-01.webp",
+    "width": 1512,
+    "height": 634
+  },
+  "/assets/research/ea2-p59-quotes-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p59-quotes-01.webp",
+    "width": 1512,
+    "height": 633
+  },
+  "/assets/research/ea2-p60-quotes-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p60-quotes-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p61-quotes-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p61-quotes-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p62-pieces-orders-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p62-pieces-orders-01.webp",
+    "width": 1512,
+    "height": 976
+  },
+  "/assets/research/ea2-p63-delivery-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p63-delivery-01.webp",
+    "width": 1210,
+    "height": 1130
+  },
+  "/assets/research/ea2-p63-delivery-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p63-delivery-02.webp",
+    "width": 1512,
+    "height": 1289
+  },
+  "/assets/research/ea2-p64-invoice-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p64-invoice-01.webp",
+    "width": 1210,
+    "height": 1032
+  },
+  "/assets/research/ea2-p64-invoice-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p64-invoice-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p65-piece-record-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p65-piece-record-01.webp",
+    "width": 1512,
+    "height": 636
+  },
+  "/assets/research/ea2-p66-piece-record-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p66-piece-record-01.webp",
+    "width": 1512,
+    "height": 1288
+  },
+  "/assets/research/ea2-p66-piece-record-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p66-piece-record-02.webp",
+    "width": 1210,
+    "height": 1519
+  },
+  "/assets/research/ea2-p67-costing-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p67-costing-01.webp",
+    "width": 1210,
+    "height": 1519
+  },
+  "/assets/research/ea2-p67-costing-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p67-costing-02.webp",
+    "width": 1512,
+    "height": 1288
+  },
+  "/assets/research/ea2-p68-message-template-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p68-message-template-01.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p68-message-template-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p68-message-template-02.webp",
+    "width": 1210,
+    "height": 1031
+  },
+  "/assets/research/ea2-p70-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p70-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 492
+  },
+  "/assets/research/ea2-p71-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p71-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 296
+  },
+  "/assets/research/ea2-p71-historical-iteration-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p71-historical-iteration-02.webp",
+    "width": 1512,
+    "height": 476
+  },
+  "/assets/research/ea2-p72-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p72-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 1008
+  },
+  "/assets/research/ea2-p73-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p73-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 1051
+  },
+  "/assets/research/ea2-p74-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p74-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/ea2-p74-historical-iteration-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p74-historical-iteration-02.webp",
+    "width": 1512,
+    "height": 489
+  },
+  "/assets/research/ea2-p75-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p75-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/ea2-p75-historical-iteration-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p75-historical-iteration-02.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/ea2-p76-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p76-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/ea2-p76-historical-iteration-02.png": {
+    "preview": "/assets/derived/previews/research--ea2-p76-historical-iteration-02.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/ea2-p77-historical-iteration-01.png": {
+    "preview": "/assets/derived/previews/research--ea2-p77-historical-iteration-01.webp",
+    "width": 1512,
+    "height": 485
+  },
+  "/assets/research/pitch-bud.jpg": {
+    "preview": "/assets/derived/previews/research--pitch-bud.webp",
+    "width": 483,
+    "height": 299
+  },
+  "/assets/research/pitch-rose.jpg": {
+    "preview": "/assets/derived/previews/research--pitch-rose.webp",
+    "width": 537,
+    "height": 332
+  },
+  "/assets/research/pitch-thorn.jpg": {
+    "preview": "/assets/derived/previews/research--pitch-thorn.webp",
+    "width": 537,
+    "height": 332
+  }
+}

@@ -1,0 +1,9 @@
+import logos from '../data/brand-logos.json';
+import './BrandReferences.css';
+const byName=(name:string)=>logos.find(item=>item.brand===name);
+const tools=[['Shopify','Storefront'],['Google Sheets','WIP & client orders'],['Excel','Follow-ups & consolidation'],['Tally','Accounting'],['WhatsApp','Conversations & coordination']];
+export default function BrandReferences({section}:{section:number}){
+  if(section===7)return <div className="brand-reference-spread"><div className="brand-reference-intro"><span>Public-facing reference houses</span><p>Trust.<br/>Discovery.<br/>Personal service.</p></div><div className="comparison-brandmarks">{['Zoya','Amrapali'].map(name=>{const logo=byName(name);return logo?<a key={name} href={logo.source_url} target="_blank" rel="noreferrer"><img src={logo.file} alt={name+' logo'} loading="lazy"/><span>{name}</span></a>:null;})}</div></div>;
+  if(section===17)return <div className="tool-landscape"><div className="tool-landscape-header"><span>Reported tool ecology / September 2026</span><h3>Information lives<br/>in different places.</h3></div><div className="tool-logo-grid">{tools.map(([name,role])=>{const logo=byName(name);return <div className={'tool-logo tool-'+name.replaceAll(' ','-').toLowerCase()} key={name}>{logo&&<a href={name==='Shopify'?'https://www.shopify.com/':logo.source_url} target="_blank" rel="noreferrer"><img src={logo.file} alt={name+' logo'} loading="lazy"/></a>}<h4>{name}</h4><p>{role}</p></div>;})}<div className="tool-logo tool-synergix"><div className="tool-plain-name">Synergix</div><h4>Stock / Pricing / Sales</h4><p>Ready-stock and operational records</p></div></div><div className="manual-connection"><span>Between them</span><p>People carry the context.</p><span>Calls / Messages / Manual updates</span></div></div>;
+  return null;
+}

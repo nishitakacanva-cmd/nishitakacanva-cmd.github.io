@@ -1,0 +1,10 @@
+import {readFile,access} from 'node:fs/promises';
+import path from 'node:path';
+const root=path.resolve('dist');
+const html=await readFile(path.join(root,'index.html'),'utf8');
+const ids=[...html.matchAll(/data-section="(\d+)"/g)].map(x=>Number(x[1]));
+const expected=Array.from({length:60},(_,i)=>i+1);
+if(JSON.stringify(ids)!==JSON.stringify(expected))throw Error('All sixty ordered sections must be prerendered.');
+const urls=new Set([...html.matchAll(/(?:src|href)="(\/assets\/[^"#?]+)(?:[?#][^"]*)?"/g)].map(x=>x[1]));
+for(const file of urls)await access(path.join(root,file.slice(1)));
+console.log(`Site check passed: ${ids.length} sections; ${urls.size} linked local assets.`);

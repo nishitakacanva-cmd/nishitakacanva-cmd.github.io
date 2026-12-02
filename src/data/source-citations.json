@@ -1,0 +1,619 @@
+[
+  {
+    "section_id": 1,
+    "source_ids": [
+      "ea2",
+      "figma"
+    ],
+    "citation": "EA2 p1; Figma About the Brand 12:84; demo.txt."
+  },
+  {
+    "section_id": 2,
+    "source_ids": [
+      "interview",
+      "research-deck",
+      "master-preinterview",
+      "spec"
+    ],
+    "citation": "Interview pp7–11; Master Research Deck slides 3–5; Spec §§1–4."
+  },
+  {
+    "section_id": 3,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "final-pitch"
+    ],
+    "citation": "Spec cover and §§1,4,17; EA2 p1; Figma overview frames 237:6923–6989; Final Pitch Presentation."
+  },
+  {
+    "section_id": 4,
+    "source_ids": [
+      "ea2",
+      "research-deck",
+      "master-preinterview"
+    ],
+    "citation": "Master consolidated research §§2.1–2.4; Master Research Deck slides 7–13; EA2 p3."
+  },
+  {
+    "section_id": 5,
+    "source_ids": [
+      "interview",
+      "research-infographic",
+      "master-preinterview"
+    ],
+    "citation": "Master research §§3.1–3.6; Interview p7; Infographic p1."
+  },
+  {
+    "section_id": 6,
+    "source_ids": [
+      "interview",
+      "master-preinterview",
+      "figjam"
+    ],
+    "citation": "Master research §5; FigJam Farah Khan World Overview 21:820; interview pp7–10."
+  },
+  {
+    "section_id": 7,
+    "source_ids": [
+      "master-preinterview",
+      "figjam"
+    ],
+    "citation": "FigJam Comparison 3:99, Similarities 3:89, Differences 3:93, Learnings 3:83, Opportunities 3:86; master research §6."
+  },
+  {
+    "section_id": 8,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "questionnaire",
+      "research-deck",
+      "master-preinterview",
+      "spec",
+      "figjam"
+    ],
+    "citation": "Questionnaire pp1–3; Master Research Deck slide 2; interview; spec dated 12 Oct; EA2."
+  },
+  {
+    "section_id": 9,
+    "source_ids": [
+      "research-infographic",
+      "research-deck",
+      "master-preinterview"
+    ],
+    "citation": "Infographic p1; Master Research Deck slides 2–5, 19; master DOCX §§1–4."
+  },
+  {
+    "section_id": 10,
+    "source_ids": [
+      "research-infographic",
+      "research-deck",
+      "master-preinterview"
+    ],
+    "citation": "Master research §§3.6,4; Research Deck slides 20–21; infographic."
+  },
+  {
+    "section_id": 11,
+    "source_ids": [
+      "interview",
+      "questionnaire"
+    ],
+    "citation": "Meeting notes pp7–11; Questionnaire pp1–3."
+  },
+  {
+    "section_id": 12,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "final-pitch"
+    ],
+    "citation": "Interview pp7–11; spec §§1,17.4; Figma 237:6983; Final Pitch Presentation."
+  },
+  {
+    "section_id": 13,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "FigJam stakeholder map and Stakeholder Features 72:1801; EA2 p7; spec §4; Final Pitch Presentation."
+  },
+  {
+    "section_id": 14,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec"
+    ],
+    "citation": "Spec §4.1; EA2 p7; interview pp8–11."
+  },
+  {
+    "section_id": 15,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "FigJam lanes 156:1501–1525; spec §§4,9; Figma 237:6923–6989; Final Pitch Presentation."
+  },
+  {
+    "section_id": 16,
+    "source_ids": [
+      "interview",
+      "master-preinterview"
+    ],
+    "citation": "Interview pp7–11; Master research §§3,10."
+  },
+  {
+    "section_id": 17,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec"
+    ],
+    "citation": "Interview pp8–10; EA2 p5; spec §§1,3."
+  },
+  {
+    "section_id": 18,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "figjam"
+    ],
+    "citation": "Interview pp8–11; FigJam lanes and research synthesis 53:1562; EA2 pp9–12."
+  },
+  {
+    "section_id": 19,
+    "source_ids": [
+      "interview",
+      "figjam"
+    ],
+    "citation": "FigJam SWOT 3:15912; Positioning 44:1537; interview."
+  },
+  {
+    "section_id": 20,
+    "source_ids": [
+      "figjam"
+    ],
+    "citation": "FigJam Rose 3:671, Thorn 3:675, Bud 3:679."
+  },
+  {
+    "section_id": 21,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec"
+    ],
+    "citation": "Interview pp8–11; Spec §3; EA2 p5."
+  },
+  {
+    "section_id": 22,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma"
+    ],
+    "citation": "Figma 12:2; EA2 p5; Spec §3."
+  },
+  {
+    "section_id": 23,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "Spec §§17–18; FigJam 156:1847; interview p11; Final Pitch Presentation."
+  },
+  {
+    "section_id": 24,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "FigJam Stakeholder Features 72:1801 and 67:1866; Spec §§4–5; interview; Final Pitch Presentation."
+  },
+  {
+    "section_id": 25,
+    "source_ids": [
+      "spec",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "FigJam Stakeholder Features, 156:1561, 156:1573, 156:1621; spec §18; Final Pitch Presentation."
+  },
+  {
+    "section_id": 26,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "FigJam stakeholder feature priorities; Spec §§14,17,18; Figma overview and Sales Employee frames; Final Pitch Presentation."
+  },
+  {
+    "section_id": 27,
+    "source_ids": [
+      "spec",
+      "figjam",
+      "initial-html",
+      "final-pitch"
+    ],
+    "citation": "Spec §§1,5,6; FigJam shared piece 156:1591; demo.txt; Final Pitch Presentation."
+  },
+  {
+    "section_id": 28,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec",
+      "figma"
+    ],
+    "citation": "Interview p11; Spec §§16–17; Figma navigation/components."
+  },
+  {
+    "section_id": 29,
+    "source_ids": [
+      "spec",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "Spec §§5–8; FigJam 156:1545, 156:1561, 156:1591; demo.txt; Final Pitch Presentation."
+  },
+  {
+    "section_id": 30,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "Spec §§5,13; FigJam 156:1591; Figma 652:15081, 747:27766; Final Pitch Presentation."
+  },
+  {
+    "section_id": 31,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp9–12,21; Figma 438:19439; Spec §9; FigJam role flow; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 32,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Spec §§7–9; FigJam 156:1545, 156:1641; Figma 687:21586 and 237 series; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 33,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "FigJam lanes 156:1501–1525, 156:1591; Spec §§11–13; interview; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 34,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "FigJam 156:1561, 156:1573, 156:1847; Figma 265:12192; Spec §§7,13,18; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 35,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "initial-html",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "FK_World_SaaS_Dashboard.html; Spec §§14–15; Figma FIRST DRAFT 366:13247; EA2 pp38–77; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 36,
+    "source_ids": [
+      "ea2",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp69–77; Figma FIRST DRAFT and Sales Employee 01–04; prior project feedback as user-provided context; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 37,
+    "source_ids": [
+      "ea2",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp14,16,21,32,38,47,70,74; Figma color 51:16173, typography 149:61647; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 38,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp14,16; Spec §16; Figma 51:16173 and 149:61647; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 39,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp18–36; Figma 13:3239, 104:19360, 104:19430, 52:63617, 67:24995; Spec §15.8; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 40,
+    "source_ids": [
+      "interview",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Meeting notes cover and p8; user-described draft; FigJam evidence convention; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 41,
+    "source_ids": [
+      "ea2",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "EA2 pp38–68; Figma 401:14913 and 237 series; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 42,
+    "source_ids": [
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6923,6929,6935,6941,6947,6953,6959,6965,6971,6977,6983,6989; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 43,
+    "source_ids": [
+      "ea2",
+      "figma",
+      "final-pitch"
+    ],
+    "citation": "Figma 237:6923; 366:13247; 401:14913–530:17627; EA2 p38; Final Pitch Presentation."
+  },
+  {
+    "section_id": 44,
+    "source_ids": [
+      "ea2",
+      "figma"
+    ],
+    "citation": "Figma 558:22443, 656:17476–18986, 558:25355, 788:29201; EA2 pp21–23."
+  },
+  {
+    "section_id": 45,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 652:16357; Spec §§4.3–4.4,15.8; interview p11; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 46,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "figma"
+    ],
+    "citation": "Figma 652:28889, 656:30663–37395, 265:11741, 687:21586; EA2 pp19–20,43–46; interview p8."
+  },
+  {
+    "section_id": 47,
+    "source_ids": [
+      "ea2",
+      "spec",
+      "figma",
+      "final-pitch"
+    ],
+    "citation": "Figma 652:15081,21055,22828,23259,23648,24076,24814,25246,25659,26193,27030; EA2 pp47–52; Spec §15; Final Pitch Presentation."
+  },
+  {
+    "section_id": 48,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 265:12192, 732:24723, 747:25637–27766, 747:28164; EA2 pp53–55; interview pp8–9; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 49,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 776:30058, 652:17361, 652:24814; Spec §§11,17; interview p11; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 50,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 776:30910, 789:26826–29336, 810:28951, 813:29311, 813:29759, 815:30686, 237:6983; interview pp8–11; Spec §15.6; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 51,
+    "source_ids": [
+      "interview",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6935,6941, 652:24076; FigJam Design lane 156:1507; interview pp8–10; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 52,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6947,6953; FigJam Sourcing lane 156:1513; Spec §4.4; interview pp10–11; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 53,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6959,6965; FigJam Production lane 156:1519; Spec §§4.3,15.7; interview p10; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 54,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 788:29446, 825:32042, 815:31227; FigJam 156:1591; Spec §§5,15.5; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 55,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma listed frames; interview p9; EA2 pp64–68; Spec §§17–18; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 56,
+    "source_ids": [
+      "figma",
+      "figjam",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6971,6977; FigJam Marketing lane 156:1525 and validation 156:1847; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 57,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "figma",
+      "final-pitch",
+      "team-design-history",
+      "jury-role-route-evidence"
+    ],
+    "citation": "Figma 237:6929,6941,6953,6965,6977,6989; EA2 pp32–36; interview p10; team-confirmed design history and jury-answer images; Final Pitch Presentation."
+  },
+  {
+    "section_id": 58,
+    "source_ids": [
+      "spec",
+      "figma",
+      "figjam",
+      "final-pitch"
+    ],
+    "citation": "demo.txt; Figma 237 series and Sales frames; Spec §11; FigJam shared record; Final Pitch Presentation."
+  },
+  {
+    "section_id": 59,
+    "source_ids": [
+      "interview",
+      "spec",
+      "figma"
+    ],
+    "citation": "Interview p11; Spec §§17–18; Figma costing target 237:6983."
+  },
+  {
+    "section_id": 60,
+    "source_ids": [
+      "ea2",
+      "interview",
+      "spec",
+      "final-pitch"
+    ],
+    "citation": "Spec §§1,17; interview p11; EA2; demo.txt; Final Pitch Presentation."
+  }
+]

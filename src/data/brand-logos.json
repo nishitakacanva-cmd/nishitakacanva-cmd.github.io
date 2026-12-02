@@ -1,0 +1,58 @@
+[
+  {
+    "id": "logo-zoya",
+    "brand": "Zoya",
+    "file": "/assets/logos/zoya.png",
+    "source_url": "https://www.zoya.in/",
+    "credit": "Zoya / Titan Company"
+  },
+  {
+    "id": "logo-amrapali",
+    "brand": "Amrapali",
+    "file": "/assets/logos/amrapali.png",
+    "source_url": "https://amrapalijewels.com/",
+    "credit": "Amrapali Jewels"
+  },
+  {
+    "id": "logo-shopify",
+    "brand": "Shopify",
+    "file": "/assets/logos/shopify.svg",
+    "source_url": "https://www.shopify.com/brand-assets",
+    "credit": "Shopify Inc."
+  },
+  {
+    "id": "logo-google-sheets",
+    "brand": "Google Sheets",
+    "file": "/assets/logos/google-sheets.png",
+    "source_url": "https://workspace.google.com/products/sheets/",
+    "credit": "Google LLC"
+  },
+  {
+    "id": "logo-excel",
+    "brand": "Excel",
+    "file": "/assets/logos/excel.svg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Excel_(2025%E2%80%93present).svg",
+    "credit": "Microsoft; attributed SVG via Wikimedia Commons"
+  },
+  {
+    "id": "logo-tally",
+    "brand": "Tally",
+    "file": "/assets/logos/tally.svg",
+    "source_url": "https://tallysolutions.com/tally-news/",
+    "credit": "Tally Solutions"
+  },
+  {
+    "id": "logo-whatsapp",
+    "brand": "WhatsApp",
+    "file": "/assets/logos/whatsapp.svg",
+    "source_url": "https://github.com/simple-icons/simple-icons/blob/develop/icons/whatsapp.svg",
+    "credit": "WhatsApp / Meta; maintained vector via Simple Icons"
+  },
+  {
+    "id": "logo-synergix",
+    "brand": "Synergix",
+    "file": "/assets/logos/synergix.png",
+    "source_url": "https://www.synergixtech.com/",
+    "credit": "Synergix Technologies"
+  }
+]

@@ -1,0 +1,329 @@
+{
+  "source_date": "2026-12-01",
+  "source_files": {
+    "typography": "Typography.pdf, supplied 1 December 2026",
+    "colour": "COLOUR System.pdf, supplied 1 December 2026"
+  },
+  "verification": "Both supplied one-page PDFs were text-extracted, rendered with Poppler and visually inspected. Numeric values and labels below are transcribed from the supplied specifications.",
+  "scope": "Product design specification. Keep distinct from the case study publication's editorial palette and responsive type scale. Do not recolour existing product screenshots to match this transcription.",
+  "typography": {
+    "families": [
+      "Source Serif 4",
+      "Poppins"
+    ],
+    "family_assignment_note": "Heading specimens visibly use Source Serif 4; subtitle, body, caption, label and button specimens visibly use Poppins. The document names both families. PDF font-name metadata did not resolve; assignment is visually checked rather than inferred from hidden metadata.",
+    "unit_note": "The source labels the columns Size and Line without a printed unit. Values below are the original design-scale numbers, suitable for px interpretation in an explicitly labelled web specimen.",
+    "styles": [
+      {
+        "id": "h1",
+        "label": "H1. Headline",
+        "family": "Source Serif 4",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 48,
+        "line": 58
+      },
+      {
+        "id": "h2",
+        "label": "H2. Headline",
+        "family": "Source Serif 4",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 40,
+        "line": 48
+      },
+      {
+        "id": "h3",
+        "label": "H3. Headline",
+        "family": "Source Serif 4",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 32,
+        "line": 38
+      },
+      {
+        "id": "h4",
+        "label": "H4. Headline",
+        "family": "Source Serif 4",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 28,
+        "line": 34
+      },
+      {
+        "id": "h5",
+        "label": "H5. Headline",
+        "family": "Source Serif 4",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 24,
+        "line": 28
+      },
+      {
+        "id": "s1",
+        "label": "S1. Subtitle",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 18,
+        "line": 28
+      },
+      {
+        "id": "s2",
+        "label": "S2. Subtitle",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 16,
+        "line": 24
+      },
+      {
+        "id": "b1",
+        "label": "B1. Body",
+        "family": "Poppins",
+        "weight": "Regular",
+        "weight_number": 400,
+        "size": 16,
+        "line": 24
+      },
+      {
+        "id": "b2",
+        "label": "B2. Body",
+        "family": "Poppins",
+        "weight": "Medium",
+        "weight_number": 500,
+        "size": 16,
+        "line": 24
+      },
+      {
+        "id": "b3",
+        "label": "B3. Body",
+        "family": "Poppins",
+        "weight": "Regular",
+        "weight_number": 400,
+        "size": 14,
+        "line": 20
+      },
+      {
+        "id": "b4",
+        "label": "B4. Body",
+        "family": "Poppins",
+        "weight": "Medium",
+        "weight_number": 500,
+        "size": 14,
+        "line": 20
+      },
+      {
+        "id": "c1",
+        "label": "C1. Caption",
+        "family": "Poppins",
+        "weight": "Regular",
+        "weight_number": 400,
+        "size": 12,
+        "line": 16
+      },
+      {
+        "id": "c2",
+        "label": "C2. Caption",
+        "family": "Poppins",
+        "weight": "Medium",
+        "weight_number": 500,
+        "size": 12,
+        "line": 16
+      },
+      {
+        "id": "c3",
+        "label": "C3. Caption",
+        "family": "Poppins",
+        "weight": "Medium",
+        "weight_number": 500,
+        "size": 10,
+        "line": 14
+      },
+      {
+        "id": "label",
+        "label": "Label",
+        "family": "Poppins",
+        "weight": "Medium",
+        "weight_number": 500,
+        "size": 12,
+        "line": 16
+      }
+    ],
+    "button_styles": [
+      {
+        "id": "giant",
+        "label": "Giant",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 18,
+        "line": 24
+      },
+      {
+        "id": "large",
+        "label": "Large",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 16,
+        "line": 20
+      },
+      {
+        "id": "medium",
+        "label": "Medium",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 14,
+        "line": 16
+      },
+      {
+        "id": "small",
+        "label": "Small",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 12,
+        "line": 16
+      },
+      {
+        "id": "tiny",
+        "label": "Tiny",
+        "family": "Poppins",
+        "weight": "Semi Bold",
+        "weight_number": 600,
+        "size": 10,
+        "line": 12
+      }
+    ],
+    "unspecified": [
+      "Button fill",
+      "Button border",
+      "Button radius",
+      "Button padding",
+      "Hover/focus state styling",
+      "Letter spacing"
+    ]
+  },
+  "colour": {
+    "groups": [
+      {
+        "label": "Teal",
+        "swatches": [
+          {
+            "label": "Teal soft",
+            "hex": "#E9FBFF"
+          },
+          {
+            "label": "Teal light",
+            "hex": "#C1F5FF"
+          },
+          {
+            "label": "Teal",
+            "hex": "#8DC7D3"
+          },
+          {
+            "label": "Teal Dark",
+            "hex": "#6097A2"
+          },
+          {
+            "label": "Teal Darker",
+            "hex": "#366C76"
+          }
+        ]
+      },
+      {
+        "label": "Beige",
+        "swatches": [
+          {
+            "label": "Yellow soft",
+            "hex": "#FFFCF6"
+          },
+          {
+            "label": "Yellow light",
+            "hex": "#FFF1C9"
+          },
+          {
+            "label": "Yellow",
+            "hex": "#F9DD8A"
+          },
+          {
+            "label": "Beige",
+            "hex": "#D8965D"
+          },
+          {
+            "label": "Beige Dark",
+            "hex": "#B4753F"
+          },
+          {
+            "label": "Beige Darker",
+            "hex": "#895324"
+          }
+        ]
+      },
+      {
+        "label": "Neutrals",
+        "swatches": [
+          {
+            "label": "Grey White",
+            "hex": "#FAFAFA"
+          },
+          {
+            "label": "Grey light",
+            "hex": "#E0E0E0"
+          },
+          {
+            "label": "Grey",
+            "hex": "#9C9C9C"
+          },
+          {
+            "label": "Grey Dark",
+            "hex": "#4A4A4A"
+          },
+          {
+            "label": "Grey Black",
+            "hex": "#313131"
+          },
+          {
+            "label": "Black",
+            "hex": "#090808"
+          }
+        ]
+      }
+    ],
+    "additional_unlabelled_groups": [
+      [
+        "#4E61F6",
+        "#7280ED",
+        "#CBD1FF"
+      ],
+      [
+        "#43B75D",
+        "#62CD7A",
+        "#B6F2C3"
+      ],
+      [
+        "#0095FF",
+        "#47B3FF",
+        "#C5E7FF"
+      ],
+      [
+        "#FFAA00",
+        "#FEC960",
+        "#FFE8BB"
+      ],
+      [
+        "#EE443F",
+        "#F96965",
+        "#FFB0AE"
+      ]
+    ],
+    "review_notes": [
+      "The source names the warm orange-looking swatch Beige, #D8965D. Preserve its original label when presenting the specification.",
+      "The original Figma sales/header frame inspected previously used #D8965E as a fill, one hex step away from the PDF's #D8965D. Preserve each source rather than silently harmonising screenshots.",
+      "The additional five groups have hex labels but no printed semantic names. Do not claim their meaning is verified error/success/information tokens.",
+      "The PDF provides no maroon token. Maroon belongs only to the separately supplied initial exploration imagery."
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "43": [
+    {
+      "node": "401:14913",
+      "title": "Your day, at a glance",
+      "caption": "The designed sales header brings overdue follow-ups, today’s work, new enquiries and quotes to action into one glance. The figures are example data.",
+      "rect": {
+        "x": 0.1984127,
+        "y": 0.10908168,
+        "w": 0.46957672,
+        "h": 0.11415525
+      },
+      "file": "/assets/figma/figma_401-14913_sales-employee_v01@2x.png",
+      "sourcePixels": {
+        "x": 600,
+        "y": 430,
+        "w": 1420,
+        "h": 450
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3942
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    },
+    {
+      "node": "401:14913",
+      "title": "My tasks",
+      "caption": "The task panel brings due-date filters and specific next actions together, including a sourcing update and quote inputs.",
+      "rect": {
+        "x": 0.1984127,
+        "y": 0.32470827,
+        "w": 0.20833333,
+        "h": 0.33231862
+      },
+      "file": "/assets/figma/figma_401-14913_sales-employee_v01@2x.png",
+      "sourcePixels": {
+        "x": 600,
+        "y": 1280,
+        "w": 630,
+        "h": 1310
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3942
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    },
+    {
+      "node": "401:14913",
+      "title": "My clients’ active pieces",
+      "caption": "Piece names sit beside visible states including Watch, At Risk, Delivered and Overdue.",
+      "rect": {
+        "x": 0.43650794,
+        "y": 0.61390157,
+        "w": 0.25132275,
+        "h": 0.21562659
+      },
+      "file": "/assets/figma/figma_401-14913_sales-employee_v01@2x.png",
+      "sourcePixels": {
+        "x": 1320,
+        "y": 2420,
+        "w": 760,
+        "h": 850
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3942
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    }
+  ],
+  "44": [
+    {
+      "node": "558:22443",
+      "title": "A named action, an owner and a status",
+      "caption": "The task list places Task, Owner, Dept, Priority, Due and Status together. Each example row carries its enquiry, quote, client or piece context.",
+      "rect": {
+        "x": 0.20502646,
+        "y": 0.32996894,
+        "w": 0.7473545,
+        "h": 0.22709627
+      },
+      "file": "/assets/figma/figma_558-22443_tasks_v01@2x.png",
+      "sourcePixels": {
+        "x": 620,
+        "y": 850,
+        "w": 2260,
+        "h": 585
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 2576
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    }
+  ],
+  "47": [
+    {
+      "node": "652:15081",
+      "title": "Preferences with a verification cue",
+      "caption": "The Preferences panel includes jewellery interests, style, stones, metal, occasion, budget, preferred channel, source and last interaction. “Confirmed” and a last-verified date are visible design cues.",
+      "rect": {
+        "x": 0.18518519,
+        "y": 0.28587016,
+        "w": 0.46130952,
+        "h": 0.17184943
+      },
+      "file": "/assets/figma/figma_652-15081_client-profile_v01@2x.png",
+      "sourcePixels": {
+        "x": 560,
+        "y": 1048,
+        "w": 1395,
+        "h": 630
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3666
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    },
+    {
+      "node": "652:15081",
+      "title": "The active piece stays in context",
+      "caption": "The client overview presents the Emerald Halo Ring with its Watch state, Design stage and estimated date.",
+      "rect": {
+        "x": 0.18518519,
+        "y": 0.46644845,
+        "w": 0.46130952,
+        "h": 0.09683579
+      },
+      "file": "/assets/figma/figma_652-15081_client-profile_v01@2x.png",
+      "sourcePixels": {
+        "x": 560,
+        "y": 1710,
+        "w": 1395,
+        "h": 355
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3666
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    },
+    {
+      "node": "652:15081",
+      "title": "A visible activity history",
+      "caption": "Recent Activity brings stage changes, costing and enquiry creation into a dated history with named owners.",
+      "rect": {
+        "x": 0.6630291,
+        "y": 0.65739225,
+        "w": 0.30092593,
+        "h": 0.25913803
+      },
+      "file": "/assets/figma/figma_652-15081_client-profile_v01@2x.png",
+      "sourcePixels": {
+        "x": 2005,
+        "y": 2410,
+        "w": 910,
+        "h": 950
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3666
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    }
+  ],
+  "50": [
+    {
+      "node": "776:30910",
+      "title": "A quote carries its decision state",
+      "caption": "The quotes list shows the quote, client, piece, status, total, costing owner and validity date. Approved, Internal Review, Sent to Client and Rejected appear as designed example states.",
+      "rect": {
+        "x": 0.20502646,
+        "y": 0.32971296,
+        "w": 0.74404762,
+        "h": 0.27152832
+      },
+      "file": "/assets/figma/figma_776-30910_quotes_v01@2x.png",
+      "sourcePixels": {
+        "x": 620,
+        "y": 850,
+        "w": 2250,
+        "h": 700
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 2578
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    },
+    {
+      "node": "776:30910",
+      "title": "An explicit amount restriction",
+      "caption": "The Internal Review row uses “Amt Restricted” in place of a total, giving restricted information a visible treatment.",
+      "rect": {
+        "x": 0.56547619,
+        "y": 0.32971296,
+        "w": 0.37698413,
+        "h": 0.18231187
+      },
+      "file": "/assets/figma/figma_776-30910_quotes_v01@2x.png",
+      "sourcePixels": {
+        "x": 1710,
+        "y": 850,
+        "w": 1140,
+        "h": 470
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 2578
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    }
+  ],
+  "54": [
+    {
+      "node": "788:29446",
+      "title": "Commitments and risk in the list",
+      "caption": "The Pieces & Orders list brings stage, PoC, blocker, commitment and risk together, with Estimated and Confirmed dates visibly distinguished.",
+      "rect": {
+        "x": 0.20502646,
+        "y": 0.21421371,
+        "w": 0.7473545,
+        "h": 0.14364919
+      },
+      "file": "/assets/figma/figma_788-29446_piece-record_v01@2x.png",
+      "sourcePixels": {
+        "x": 620,
+        "y": 850,
+        "w": 2260,
+        "h": 570
+      },
+      "naturalSize": {
+        "width": 3024,
+        "height": 3968
+      },
+      "verification": "Visually checked against the original native Figma PNG on 2026-11-30. Crop only; no content retouching."
+    }
+  ]
+}

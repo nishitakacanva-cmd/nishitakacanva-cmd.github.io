@@ -1,0 +1,254 @@
+[
+  {
+    "id": "production-prompt",
+    "title": "Atelier OS — Claude/Codex master production prompt",
+    "kind": "production_brief",
+    "evidence_status": "instruction",
+    "availability": "found_and_read_completely",
+    "url": null,
+    "note": "Authoritative publication specification. It directs production; it is not independent research evidence."
+  },
+  {
+    "id": "production-docx",
+    "title": "Atelier OS — Continuous Scroll Master Build Brief",
+    "kind": "production_brief",
+    "evidence_status": "instruction",
+    "availability": "found_and_extracted",
+    "url": null,
+    "note": "Contains three embedded illustrative reference boards. These are not authentic product or jewellery evidence."
+  },
+  {
+    "id": "ea3-handoff",
+    "title": "Atelier OS — EA3 15 Slide Content Handoff",
+    "kind": "working_narrative",
+    "evidence_status": "instruction",
+    "availability": "found_and_extracted",
+    "url": null,
+    "note": "Supplemental narrative; does not replace the sixty-section publication specification."
+  },
+  {
+    "id": "ea2",
+    "title": "EA2 — UI Strategy for Digital Products",
+    "kind": "design_submission",
+    "evidence_status": "design",
+    "availability": "found_and_extracted",
+    "url": null,
+    "note": "79-page submission, including interface designs, information architecture, visual system and historical iterations. Embedded images are genuine submitted-state evidence; they are not fresh final Figma exports."
+  },
+  {
+    "id": "interview",
+    "title": "24 September 2026 stakeholder discussion — Gemini meeting notes",
+    "kind": "stakeholder_notes",
+    "evidence_status": "primary_notes",
+    "availability": "found_and_extracted",
+    "url": null,
+    "note": "12 pages. Gemini-generated notes include an accuracy-review reminder. Operational numbers are stakeholder reports, not independently measured results. Planned additional interviews are not completed research."
+  },
+  {
+    "id": "questionnaire",
+    "title": "Questionnaire",
+    "kind": "research_instrument",
+    "evidence_status": "primary_reference",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": "Referenced in the production prompt; original file not retrieved in the inspected workspace/sources and Downloads search."
+  },
+  {
+    "id": "research-infographic",
+    "title": "Farah Khan Research Infographic",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": "Referenced summary; original not retrieved in checked locations."
+  },
+  {
+    "id": "research-deck",
+    "title": "Farah Khan World Master Research Deck",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": "Referenced slides remain narrative pointers until the original deck is supplied or retrieved."
+  },
+  {
+    "id": "preinterview-research",
+    "title": "Farah Khan World — Pre-Interview Research",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": null
+  },
+  {
+    "id": "master-preinterview",
+    "title": "Farah Khan World — Master Pre-Interview Secondary Research",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": null
+  },
+  {
+    "id": "preinterview-secondary",
+    "title": "Farah Khan World — Pre-Interview Secondary Research",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": null
+  },
+  {
+    "id": "preinterview-study",
+    "title": "Farah Khan World — Pre-Interview Secondary Research Study",
+    "kind": "secondary_research",
+    "evidence_status": "secondary",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": null
+  },
+  {
+    "id": "initial-html",
+    "title": "FK World SaaS Dashboard — HTML draft",
+    "kind": "prototype_artifact",
+    "evidence_status": "design",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": "Do not reconstruct this missing artifact and present it as historical work."
+  },
+  {
+    "id": "spec",
+    "title": "FK World SaaS — Master Design Specification",
+    "kind": "product_specification",
+    "evidence_status": "proposal",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": "October specification sections cited in the narrative are not proof of implemented behavior."
+  },
+  {
+    "id": "working-script",
+    "title": "Atelier OS — Master Case Study 60 Slide Script",
+    "kind": "working_narrative",
+    "evidence_status": "instruction",
+    "availability": "not_found_in_checked_locations",
+    "url": null,
+    "note": null
+  },
+  {
+    "id": "figma",
+    "title": "Farah Khan Ali × ISDI — Figma design file",
+    "kind": "design_file",
+    "evidence_status": "design",
+    "availability": "connector_metadata_access_confirmed_exports_tracked_separately",
+    "url": "https://www.figma.com/design/wUK9COP8mvX7OG7Gph87oX/FARAH-KHAH-ALI-X-ISDI?node-id=0-1",
+    "note": "Native frames preserve the original design. The 237-series represents the initial twelve-role overview exploration; detailed final flows belong to Sales Employee and Sales Manager."
+  },
+  {
+    "id": "figjam",
+    "title": "UI Strategy — Farah Khan FigJam board",
+    "kind": "strategy_board",
+    "evidence_status": "research_synthesis_and_proposal",
+    "availability": "connector_retrieval_tracked_separately",
+    "url": "https://www.figma.com/board/OH5I5Hhxl7oJ6NvwD01SFj/UI-Strategy_Farah-Khan?node-id=0-1",
+    "note": "Strategy and synthesis source. Later team-provided design evidence establishes Recognition and Import Centre within the Sales route structure."
+  },
+  {
+    "id": "livento",
+    "title": "Livento — CRM Dashboard UI/UX Branding Case Study, baseTOP",
+    "kind": "visual_benchmark",
+    "evidence_status": "reference_only",
+    "availability": "reference_media_review_tracked_separately",
+    "url": "https://www.behance.net/gallery/239045803/CRM-Dashboard-UI-UX-Branding-Case-Study",
+    "note": "Benchmark for editorial pacing, interface presentation and refinement; not a source of Atelier OS research, assets or product behavior."
+  },
+  {
+    "id": "official-home",
+    "title": "Farah Khan World — official website",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/",
+    "note": "Public accessibility does not grant image reproduction rights; current pages must not be misrepresented as September research captures."
+  },
+  {
+    "id": "official-aayat",
+    "title": "Farah Khan World — Aayat",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/pages/aayat",
+    "note": null
+  },
+  {
+    "id": "official-collections",
+    "title": "Farah Khan World — Collections",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/collections",
+    "note": null
+  },
+  {
+    "id": "official-high-jewellery",
+    "title": "Farah Khan World — High Jewellery",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/pages/high-jewellery",
+    "note": null
+  },
+  {
+    "id": "official-rare",
+    "title": "Farah Khan World — Rare by Design",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/pages/rare-by-design",
+    "note": null
+  },
+  {
+    "id": "official-aayat-collection",
+    "title": "Farah Khan World — Aayat collection",
+    "kind": "official_brand_source",
+    "evidence_status": "official",
+    "availability": "asset_retrieval_and_rights_tracked_separately",
+    "url": "https://farahkhanworld.com/collections/aayat",
+    "note": null
+  },
+  {
+    "id": "museum-lotus-textile",
+    "title": "Textile with Lotus and Arabesque Design, Gujarat, 15th century",
+    "kind": "editorial_motif_reference",
+    "evidence_status": "public_domain_decorative_reference",
+    "availability": "retrieved_and_visually_inspected",
+    "url": "https://www.metmuseum.org/art/collection/search/448528",
+    "note": "The Metropolitan Museum of Art, Purchase, V. Everit Macy Gift, 1930, accession30.112.34. Official Open Access API confirms public domain. Used only as an editorial texture; not a Farah Khan World brand asset or research evidence."
+  },
+  {
+    "id": "team-design-history",
+    "title": "Team-confirmed four-stage design development",
+    "kind": "user_confirmed_design_history",
+    "evidence_status": "design_history",
+    "availability": "user_provided_and_reviewed",
+    "url": null,
+    "note": "Twelve shared-layout overviews; Sales FIRST DRAFT; approximately twelve header and colour tests; final detailed Sales Employee and Sales Manager flows. The other ten roles remain overview screens."
+  },
+  {
+    "id": "jury-role-route-evidence",
+    "title": "Team jury answers — roles, routes, Risk Radar, quotes, import and AI use",
+    "kind": "user_provided_design_evidence",
+    "evidence_status": "design_and_team_account",
+    "availability": "six_images_visually_inspected",
+    "url": null,
+    "note": "Supplied images establish the six route groups, two full Sales designs versus ten overviews, designed Risk Radar groups, import mapping, and the team’s AI contribution account. Interface counts are demo states."
+  },
+  {
+    "id": "final-pitch",
+    "title": "Final Pitch Presentation — Farah Khan",
+    "kind": "design_presentation",
+    "evidence_status": "design_and_project_narrative",
+    "availability": "provided_text_reviewed_visual_review_by_parent",
+    "url": null,
+    "note": "Seventeen-page presentation covering brand, research, stakeholder ecology, scope, selected directions, shared records, iteration, type and the illustrative emerald-ring journey."
+  }
+]

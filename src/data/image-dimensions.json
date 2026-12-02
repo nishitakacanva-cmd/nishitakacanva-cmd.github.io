@@ -1,0 +1,1550 @@
+{
+  "/assets/brand/aayat-visual-language.jpg": [
+    800,
+    860
+  ],
+  "/assets/brand/figma_652-15200_brand-monogram-original.png": [
+    344,
+    344
+  ],
+  "/assets/brand/figma_652-15200_brand-monogram.svg": [
+    36,
+    36
+  ],
+  "/assets/brand/pitch/atelier-rings.jpg": [
+    750,
+    484
+  ],
+  "/assets/brand/pitch/campaign-diamonds.png": [
+    365,
+    547
+  ],
+  "/assets/brand/pitch/campaign-gold.png": [
+    714,
+    448
+  ],
+  "/assets/brand/pitch/campaign-high-jewellery.jpg": [
+    1018,
+    1363
+  ],
+  "/assets/brand/pitch/campaign-night.png": [
+    335,
+    597
+  ],
+  "/assets/brand/pitch/campaign-noir.jpg": [
+    1155,
+    1354
+  ],
+  "/assets/brand/pitch/campaign-rings.png": [
+    473,
+    702
+  ],
+  "/assets/brand/pitch/campaign-ruby.png": [
+    375,
+    665
+  ],
+  "/assets/brand/pitch/campaign-statement.png": [
+    534,
+    572
+  ],
+  "/assets/brand/pitch/emerald-detail.png": [
+    192,
+    192
+  ],
+  "/assets/brand/pitch/emerald-macro.png": [
+    714,
+    448
+  ],
+  "/assets/brand/pitch/farah-at-work.png": [
+    530,
+    654
+  ],
+  "/assets/brand/pitch/farah-portrait.png": [
+    1196,
+    1311
+  ],
+  "/assets/brand/pitch/fort-store.jpg": [
+    830,
+    1298
+  ],
+  "/assets/brand/pitch/gemstone-craft.png": [
+    600,
+    600
+  ],
+  "/assets/brand/pitch/high-jewellery.jpg": [
+    750,
+    484
+  ],
+  "/assets/brand/pitch/naturalia-banner.png": [
+    1260,
+    395
+  ],
+  "/assets/brand/pitch/presentation-pattern.jpg": [
+    2304,
+    1296
+  ],
+  "/assets/brand/pitch/rare-by-design.jpg": [
+    701,
+    452
+  ],
+  "/assets/brand/pitch/rings-macro.png": [
+    1400,
+    438
+  ],
+  "/assets/brand/pitch/royal-flair-banner.png": [
+    1260,
+    395
+  ],
+  "/assets/brand/royal-bloom-craft.png": [
+    960,
+    1080
+  ],
+  "/assets/brand/royal-bloom.png": [
+    900,
+    900
+  ],
+  "/assets/derived/master-brief-image1.png": [
+    1672,
+    941
+  ],
+  "/assets/derived/master-brief-image2.png": [
+    1672,
+    941
+  ],
+  "/assets/derived/master-brief-image3.png": [
+    1920,
+    1080
+  ],
+  "/assets/derived/previews/brand--aayat-visual-language.webp": [
+    800,
+    860
+  ],
+  "/assets/derived/previews/brand--figma_652-15200_brand-monogram-original.webp": [
+    344,
+    344
+  ],
+  "/assets/derived/previews/brand--pitch--atelier-rings.webp": [
+    750,
+    484
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-diamonds.webp": [
+    365,
+    547
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-gold.webp": [
+    714,
+    448
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-high-jewellery.webp": [
+    1018,
+    1363
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-night.webp": [
+    335,
+    597
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-noir.webp": [
+    1155,
+    1354
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-rings.webp": [
+    473,
+    702
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-ruby.webp": [
+    375,
+    665
+  ],
+  "/assets/derived/previews/brand--pitch--campaign-statement.webp": [
+    534,
+    572
+  ],
+  "/assets/derived/previews/brand--pitch--emerald-detail.webp": [
+    192,
+    192
+  ],
+  "/assets/derived/previews/brand--pitch--emerald-macro.webp": [
+    714,
+    448
+  ],
+  "/assets/derived/previews/brand--pitch--farah-at-work.webp": [
+    530,
+    654
+  ],
+  "/assets/derived/previews/brand--pitch--farah-portrait.webp": [
+    1196,
+    1311
+  ],
+  "/assets/derived/previews/brand--pitch--fort-store.webp": [
+    830,
+    1298
+  ],
+  "/assets/derived/previews/brand--pitch--gemstone-craft.webp": [
+    600,
+    600
+  ],
+  "/assets/derived/previews/brand--pitch--high-jewellery.webp": [
+    750,
+    484
+  ],
+  "/assets/derived/previews/brand--pitch--naturalia-banner.webp": [
+    1260,
+    395
+  ],
+  "/assets/derived/previews/brand--pitch--presentation-pattern.webp": [
+    1512,
+    851
+  ],
+  "/assets/derived/previews/brand--pitch--rare-by-design.webp": [
+    701,
+    452
+  ],
+  "/assets/derived/previews/brand--pitch--rings-macro.webp": [
+    1400,
+    438
+  ],
+  "/assets/derived/previews/brand--pitch--royal-flair-banner.webp": [
+    1260,
+    395
+  ],
+  "/assets/derived/previews/brand--royal-bloom-craft.webp": [
+    960,
+    1080
+  ],
+  "/assets/derived/previews/brand--royal-bloom.webp": [
+    900,
+    900
+  ],
+  "/assets/derived/previews/explorations--colour-system-source-page-01.webp": [
+    1051,
+    2400
+  ],
+  "/assets/derived/previews/explorations--initial-01-sales-employee-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-02-sales-manager-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-03-design-employee-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-04-design-manager-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-05-sourcing-employee-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-06-sourcing-manager-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-07-production-employee-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-08-production-manager-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-09-marketing-employee-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-10-marketing-manager-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-11-costing-pricing-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--initial-12-founder-overview.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/explorations--stage-02-sales-first-draft.webp": [
+    605,
+    484
+  ],
+  "/assets/derived/previews/explorations--typography-source-page-01.webp": [
+    1512,
+    2274
+  ],
+  "/assets/derived/previews/figma--figma_237-6923_sales-employee_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6929_sales-manager_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6935_design-employee_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6941_design-manager_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6947_sourcing-employee_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6953_sourcing-manager_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6959_production-employee_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6965_production-manager_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6971_marketing-employee_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6977_marketing-manager_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6983_costing-pricing_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_237-6989_founder_overview_v01@2x.webp": [
+    1512,
+    982
+  ],
+  "/assets/derived/previews/figma--figma_265-12192_capture-enquiry_v01@2x.webp": [
+    1512,
+    1671
+  ],
+  "/assets/derived/previews/figma--figma_401-14913_sales-employee_v01@2x.webp": [
+    1512,
+    1971
+  ],
+  "/assets/derived/previews/figma--figma_558-22443_tasks_v01@2x.webp": [
+    1512,
+    1288
+  ],
+  "/assets/derived/previews/figma--figma_652-15081_client-profile_v01@2x.webp": [
+    1512,
+    1833
+  ],
+  "/assets/derived/previews/figma--figma_652-16357_risk-radar_v01@2x.webp": [
+    1512,
+    1898
+  ],
+  "/assets/derived/previews/figma--figma_776-30910_quotes_v01@2x.webp": [
+    1512,
+    1289
+  ],
+  "/assets/derived/previews/figma--figma_788-29446_piece-record_v01@2x.webp": [
+    1512,
+    1984
+  ],
+  "/assets/derived/previews/research--ea2-p03-brand-01.webp": [
+    1280,
+    1406
+  ],
+  "/assets/derived/previews/research--ea2-p05-problem-statement-01.webp": [
+    1280,
+    589
+  ],
+  "/assets/derived/previews/research--ea2-p07-stakeholder-map-01.webp": [
+    1280,
+    1235
+  ],
+  "/assets/derived/previews/research--ea2-p09-information-architecture-01.webp": [
+    1512,
+    728
+  ],
+  "/assets/derived/previews/research--ea2-p10-workflow-01.webp": [
+    1512,
+    1221
+  ],
+  "/assets/derived/previews/research--ea2-p11-workflow-01.webp": [
+    1512,
+    340
+  ],
+  "/assets/derived/previews/research--ea2-p12-workflow-01.webp": [
+    1156,
+    1983
+  ],
+  "/assets/derived/previews/research--ea2-p12-workflow-02.webp": [
+    647,
+    2733
+  ],
+  "/assets/derived/previews/research--ea2-p14-color-system-01.webp": [
+    1280,
+    2924
+  ],
+  "/assets/derived/previews/research--ea2-p16-typography-01.webp": [
+    1024,
+    1540
+  ],
+  "/assets/derived/previews/research--ea2-p18-sidebar-components-01.webp": [
+    1512,
+    432
+  ],
+  "/assets/derived/previews/research--ea2-p19-client-table-01.webp": [
+    1343,
+    1301
+  ],
+  "/assets/derived/previews/research--ea2-p20-client-table-01.webp": [
+    1512,
+    1079
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-01.webp": [
+    1512,
+    388
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-02.webp": [
+    472,
+    292
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-03.webp": [
+    570,
+    583
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-04.webp": [
+    360,
+    1170
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-05.webp": [
+    508,
+    278
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-06.webp": [
+    184,
+    53
+  ],
+  "/assets/derived/previews/research--ea2-p21-components-07.webp": [
+    396,
+    542
+  ],
+  "/assets/derived/previews/research--ea2-p22-tasks-01.webp": [
+    1512,
+    678
+  ],
+  "/assets/derived/previews/research--ea2-p23-task-list-01.webp": [
+    1512,
+    583
+  ],
+  "/assets/derived/previews/research--ea2-p23-task-list-02.webp": [
+    1512,
+    128
+  ],
+  "/assets/derived/previews/research--ea2-p24-buttons-01.webp": [
+    1512,
+    598
+  ],
+  "/assets/derived/previews/research--ea2-p25-file-icons-01.webp": [
+    896,
+    1158
+  ],
+  "/assets/derived/previews/research--ea2-p25-file-icons-02.webp": [
+    1162,
+    1163
+  ],
+  "/assets/derived/previews/research--ea2-p26-alerts-01.webp": [
+    1280,
+    522
+  ],
+  "/assets/derived/previews/research--ea2-p26-alerts-02.webp": [
+    1451,
+    551
+  ],
+  "/assets/derived/previews/research--ea2-p27-logos-sliders-01.webp": [
+    1152,
+    625
+  ],
+  "/assets/derived/previews/research--ea2-p27-logos-sliders-02.webp": [
+    1152,
+    600
+  ],
+  "/assets/derived/previews/research--ea2-p27-logos-sliders-03.webp": [
+    1033,
+    317
+  ],
+  "/assets/derived/previews/research--ea2-p27-logos-sliders-04.webp": [
+    1033,
+    317
+  ],
+  "/assets/derived/previews/research--ea2-p27-logos-sliders-05.webp": [
+    1024,
+    479
+  ],
+  "/assets/derived/previews/research--ea2-p28-controls-01.webp": [
+    1512,
+    766
+  ],
+  "/assets/derived/previews/research--ea2-p30-iconography-01.webp": [
+    1505,
+    1469
+  ],
+  "/assets/derived/previews/research--ea2-p32-charts-01.webp": [
+    1259,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p32-charts-02.webp": [
+    1258,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p32-charts-03.webp": [
+    1259,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p32-charts-04.webp": [
+    1258,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p33-charts-01.webp": [
+    1258,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p33-charts-02.webp": [
+    1258,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p33-charts-03.webp": [
+    1258,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p33-charts-04.webp": [
+    1259,
+    586
+  ],
+  "/assets/derived/previews/research--ea2-p34-charts-01.webp": [
+    1268,
+    660
+  ],
+  "/assets/derived/previews/research--ea2-p34-charts-02.webp": [
+    1268,
+    660
+  ],
+  "/assets/derived/previews/research--ea2-p34-charts-03.webp": [
+    1268,
+    595
+  ],
+  "/assets/derived/previews/research--ea2-p34-charts-04.webp": [
+    1056,
+    550
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-01.webp": [
+    620,
+    682
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-02.webp": [
+    620,
+    682
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-03.webp": [
+    620,
+    682
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-04.webp": [
+    620,
+    682
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-05.webp": [
+    731,
+    591
+  ],
+  "/assets/derived/previews/research--ea2-p35-charts-06.webp": [
+    731,
+    591
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-01.webp": [
+    456,
+    527
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-02.webp": [
+    436,
+    410
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-03.webp": [
+    544,
+    510
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-04.webp": [
+    544,
+    512
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-05.webp": [
+    532,
+    528
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-06.webp": [
+    532,
+    528
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-07.webp": [
+    544,
+    280
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-08.webp": [
+    544,
+    280
+  ],
+  "/assets/derived/previews/research--ea2-p36-widgets-09.webp": [
+    544,
+    280
+  ],
+  "/assets/derived/previews/research--ea2-p38-sales-dashboard-01.webp": [
+    1210,
+    1577
+  ],
+  "/assets/derived/previews/research--ea2-p38-sales-dashboard-02.webp": [
+    1512,
+    1660
+  ],
+  "/assets/derived/previews/research--ea2-p39-work-overview-01.webp": [
+    1210,
+    1132
+  ],
+  "/assets/derived/previews/research--ea2-p39-work-overview-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p40-work-tasks-01.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p40-work-tasks-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p41-work-tasks-01.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p41-work-tasks-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p42-work-tasks-01.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p42-work-tasks-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p43-risk-radar-clients-01.webp": [
+    1210,
+    1519
+  ],
+  "/assets/derived/previews/research--ea2-p43-risk-radar-clients-02.webp": [
+    1210,
+    1509
+  ],
+  "/assets/derived/previews/research--ea2-p44-clients-01.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p44-clients-02.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p45-clients-01.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p45-clients-02.webp": [
+    1210,
+    1149
+  ],
+  "/assets/derived/previews/research--ea2-p46-clients-01.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p46-clients-02.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p47-client-profile-01.webp": [
+    1210,
+    1467
+  ],
+  "/assets/derived/previews/research--ea2-p47-client-profile-02.webp": [
+    1512,
+    1148
+  ],
+  "/assets/derived/previews/research--ea2-p48-client-profile-tabs-01.webp": [
+    1210,
+    919
+  ],
+  "/assets/derived/previews/research--ea2-p48-client-profile-tabs-02.webp": [
+    1210,
+    919
+  ],
+  "/assets/derived/previews/research--ea2-p49-client-profile-preferences-01.webp": [
+    1512,
+    570
+  ],
+  "/assets/derived/previews/research--ea2-p50-client-profile-01.webp": [
+    1512,
+    570
+  ],
+  "/assets/derived/previews/research--ea2-p51-client-profile-01.webp": [
+    1512,
+    570
+  ],
+  "/assets/derived/previews/research--ea2-p52-my-preferences-01.webp": [
+    1512,
+    1156
+  ],
+  "/assets/derived/previews/research--ea2-p52-my-preferences-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p53-my-enquiries-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p54-enquiries-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p55-capture-enquiry-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p56-appointments-01.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p56-appointments-02.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p57-appointments-01.webp": [
+    1512,
+    634
+  ],
+  "/assets/derived/previews/research--ea2-p58-quotes-01.webp": [
+    1512,
+    634
+  ],
+  "/assets/derived/previews/research--ea2-p59-quotes-01.webp": [
+    1512,
+    633
+  ],
+  "/assets/derived/previews/research--ea2-p60-quotes-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p61-quotes-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p62-pieces-orders-01.webp": [
+    1512,
+    976
+  ],
+  "/assets/derived/previews/research--ea2-p63-delivery-01.webp": [
+    1210,
+    1130
+  ],
+  "/assets/derived/previews/research--ea2-p63-delivery-02.webp": [
+    1512,
+    1289
+  ],
+  "/assets/derived/previews/research--ea2-p64-invoice-01.webp": [
+    1210,
+    1032
+  ],
+  "/assets/derived/previews/research--ea2-p64-invoice-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p65-piece-record-01.webp": [
+    1512,
+    636
+  ],
+  "/assets/derived/previews/research--ea2-p66-piece-record-01.webp": [
+    1512,
+    1288
+  ],
+  "/assets/derived/previews/research--ea2-p66-piece-record-02.webp": [
+    1210,
+    1519
+  ],
+  "/assets/derived/previews/research--ea2-p67-costing-01.webp": [
+    1210,
+    1519
+  ],
+  "/assets/derived/previews/research--ea2-p67-costing-02.webp": [
+    1512,
+    1288
+  ],
+  "/assets/derived/previews/research--ea2-p68-message-template-01.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p68-message-template-02.webp": [
+    1210,
+    1031
+  ],
+  "/assets/derived/previews/research--ea2-p70-historical-iteration-01.webp": [
+    1512,
+    492
+  ],
+  "/assets/derived/previews/research--ea2-p71-historical-iteration-01.webp": [
+    1512,
+    296
+  ],
+  "/assets/derived/previews/research--ea2-p71-historical-iteration-02.webp": [
+    1512,
+    476
+  ],
+  "/assets/derived/previews/research--ea2-p72-historical-iteration-01.webp": [
+    1512,
+    1008
+  ],
+  "/assets/derived/previews/research--ea2-p73-historical-iteration-01.webp": [
+    1512,
+    1051
+  ],
+  "/assets/derived/previews/research--ea2-p74-historical-iteration-01.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--ea2-p74-historical-iteration-02.webp": [
+    1512,
+    489
+  ],
+  "/assets/derived/previews/research--ea2-p75-historical-iteration-01.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--ea2-p75-historical-iteration-02.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--ea2-p76-historical-iteration-01.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--ea2-p76-historical-iteration-02.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--ea2-p77-historical-iteration-01.webp": [
+    1512,
+    485
+  ],
+  "/assets/derived/previews/research--pitch-bud.webp": [
+    483,
+    299
+  ],
+  "/assets/derived/previews/research--pitch-rose.webp": [
+    537,
+    332
+  ],
+  "/assets/derived/previews/research--pitch-thorn.webp": [
+    537,
+    332
+  ],
+  "/assets/explorations/colour-system-source-page-01.png": [
+    1051,
+    2400
+  ],
+  "/assets/explorations/initial-01-sales-employee-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-02-sales-manager-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-03-design-employee-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-04-design-manager-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-05-sourcing-employee-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-06-sourcing-manager-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-07-production-employee-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-08-production-manager-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-09-marketing-employee-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-10-marketing-manager-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-11-costing-pricing-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/initial-12-founder-overview.png": [
+    3024,
+    1964
+  ],
+  "/assets/explorations/stage-02-sales-first-draft.jpg": [
+    605,
+    484
+  ],
+  "/assets/explorations/typography-source-page-01.png": [
+    1596,
+    2400
+  ],
+  "/assets/figma/figma_237-6923_sales-employee_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6929_sales-manager_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6935_design-employee_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6941_design-manager_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6947_sourcing-employee_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6953_sourcing-manager_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6959_production-employee_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6965_production-manager_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6971_marketing-employee_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6977_marketing-manager_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6983_costing-pricing_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_237-6989_founder_overview_v01@2x.png": [
+    3024,
+    1964
+  ],
+  "/assets/figma/figma_265-12192_capture-enquiry_v01@2x.png": [
+    1713,
+    1893
+  ],
+  "/assets/figma/figma_401-14913_sales-employee_v01@2x.png": [
+    3024,
+    3942
+  ],
+  "/assets/figma/figma_558-22443_tasks_v01@2x.png": [
+    3024,
+    2576
+  ],
+  "/assets/figma/figma_652-15081_client-profile_v01@2x.png": [
+    3024,
+    3666
+  ],
+  "/assets/figma/figma_652-16357_risk-radar_v01@2x.png": [
+    3024,
+    3796
+  ],
+  "/assets/figma/figma_776-30910_quotes_v01@2x.png": [
+    3024,
+    2578
+  ],
+  "/assets/figma/figma_788-29446_piece-record_v01@2x.png": [
+    3024,
+    3968
+  ],
+  "/assets/logos/amrapali.png": [
+    768,
+    768
+  ],
+  "/assets/logos/excel.svg": [
+    486,
+    500
+  ],
+  "/assets/logos/google-sheets.png": [
+    96,
+    96
+  ],
+  "/assets/logos/shopify.svg": [
+    304,
+    87
+  ],
+  "/assets/logos/synergix.png": [
+    512,
+    512
+  ],
+  "/assets/logos/tally.svg": [
+    71,
+    28
+  ],
+  "/assets/logos/whatsapp.svg": [
+    24,
+    24
+  ],
+  "/assets/logos/zoya.png": [
+    220,
+    82
+  ],
+  "/assets/patterns/figma_652-16191_green-pattern-header.svg": [
+    1177,
+    143
+  ],
+  "/assets/patterns/figma_652-16191_green-pattern-header_v01@2x.png": [
+    2354,
+    286
+  ],
+  "/assets/patterns/figma_652-16191_green-pattern-original.png": [
+    1920,
+    1080
+  ],
+  "/assets/patterns/gujarat-indigo-floral.jpg": [
+    454,
+    700
+  ],
+  "/assets/patterns/museum-lotus-textile.jpg": [
+    773,
+    1970
+  ],
+  "/assets/research/ea2-p03-brand-01.png": [
+    1280,
+    1406
+  ],
+  "/assets/research/ea2-p05-problem-statement-01.png": [
+    1280,
+    589
+  ],
+  "/assets/research/ea2-p07-stakeholder-map-01.png": [
+    1280,
+    1235
+  ],
+  "/assets/research/ea2-p09-information-architecture-01.png": [
+    3039,
+    1463
+  ],
+  "/assets/research/ea2-p10-workflow-01.png": [
+    2316,
+    1870
+  ],
+  "/assets/research/ea2-p11-workflow-01.png": [
+    3046,
+    684
+  ],
+  "/assets/research/ea2-p12-workflow-01.png": [
+    1156,
+    1983
+  ],
+  "/assets/research/ea2-p12-workflow-02.png": [
+    647,
+    2733
+  ],
+  "/assets/research/ea2-p14-color-system-01.png": [
+    1280,
+    2924
+  ],
+  "/assets/research/ea2-p16-typography-01.png": [
+    1024,
+    1540
+  ],
+  "/assets/research/ea2-p18-sidebar-components-01.png": [
+    3367,
+    963
+  ],
+  "/assets/research/ea2-p19-client-table-01.png": [
+    1343,
+    1301
+  ],
+  "/assets/research/ea2-p20-client-table-01.png": [
+    1567,
+    1118
+  ],
+  "/assets/research/ea2-p21-components-01.png": [
+    1689,
+    433
+  ],
+  "/assets/research/ea2-p21-components-02.png": [
+    472,
+    292
+  ],
+  "/assets/research/ea2-p21-components-03.png": [
+    570,
+    583
+  ],
+  "/assets/research/ea2-p21-components-04.png": [
+    360,
+    1170
+  ],
+  "/assets/research/ea2-p21-components-05.png": [
+    508,
+    278
+  ],
+  "/assets/research/ea2-p21-components-06.png": [
+    184,
+    53
+  ],
+  "/assets/research/ea2-p21-components-07.png": [
+    396,
+    542
+  ],
+  "/assets/research/ea2-p22-tasks-01.png": [
+    2162,
+    969
+  ],
+  "/assets/research/ea2-p23-task-list-01.png": [
+    1930,
+    744
+  ],
+  "/assets/research/ea2-p23-task-list-02.png": [
+    2015,
+    171
+  ],
+  "/assets/research/ea2-p24-buttons-01.png": [
+    2774,
+    1097
+  ],
+  "/assets/research/ea2-p25-file-icons-01.png": [
+    896,
+    1158
+  ],
+  "/assets/research/ea2-p25-file-icons-02.png": [
+    1162,
+    1163
+  ],
+  "/assets/research/ea2-p26-alerts-01.png": [
+    1280,
+    522
+  ],
+  "/assets/research/ea2-p26-alerts-02.png": [
+    1451,
+    551
+  ],
+  "/assets/research/ea2-p27-logos-sliders-01.png": [
+    1152,
+    625
+  ],
+  "/assets/research/ea2-p27-logos-sliders-02.png": [
+    1152,
+    600
+  ],
+  "/assets/research/ea2-p27-logos-sliders-03.png": [
+    1033,
+    317
+  ],
+  "/assets/research/ea2-p27-logos-sliders-04.png": [
+    1033,
+    317
+  ],
+  "/assets/research/ea2-p27-logos-sliders-05.png": [
+    1024,
+    479
+  ],
+  "/assets/research/ea2-p28-controls-01.png": [
+    1671,
+    847
+  ],
+  "/assets/research/ea2-p30-iconography-01.png": [
+    1505,
+    1469
+  ],
+  "/assets/research/ea2-p32-charts-01.png": [
+    1259,
+    586
+  ],
+  "/assets/research/ea2-p32-charts-02.png": [
+    1258,
+    586
+  ],
+  "/assets/research/ea2-p32-charts-03.png": [
+    1259,
+    586
+  ],
+  "/assets/research/ea2-p32-charts-04.png": [
+    1258,
+    586
+  ],
+  "/assets/research/ea2-p33-charts-01.png": [
+    1258,
+    586
+  ],
+  "/assets/research/ea2-p33-charts-02.png": [
+    1258,
+    586
+  ],
+  "/assets/research/ea2-p33-charts-03.png": [
+    1258,
+    586
+  ],
+  "/assets/research/ea2-p33-charts-04.png": [
+    1259,
+    586
+  ],
+  "/assets/research/ea2-p34-charts-01.png": [
+    1268,
+    660
+  ],
+  "/assets/research/ea2-p34-charts-02.png": [
+    1268,
+    660
+  ],
+  "/assets/research/ea2-p34-charts-03.png": [
+    1268,
+    595
+  ],
+  "/assets/research/ea2-p34-charts-04.png": [
+    1056,
+    550
+  ],
+  "/assets/research/ea2-p35-charts-01.png": [
+    620,
+    682
+  ],
+  "/assets/research/ea2-p35-charts-02.png": [
+    620,
+    682
+  ],
+  "/assets/research/ea2-p35-charts-03.png": [
+    620,
+    682
+  ],
+  "/assets/research/ea2-p35-charts-04.png": [
+    620,
+    682
+  ],
+  "/assets/research/ea2-p35-charts-05.png": [
+    731,
+    591
+  ],
+  "/assets/research/ea2-p35-charts-06.png": [
+    731,
+    591
+  ],
+  "/assets/research/ea2-p36-widgets-01.png": [
+    456,
+    527
+  ],
+  "/assets/research/ea2-p36-widgets-02.png": [
+    436,
+    410
+  ],
+  "/assets/research/ea2-p36-widgets-03.png": [
+    544,
+    510
+  ],
+  "/assets/research/ea2-p36-widgets-04.png": [
+    544,
+    512
+  ],
+  "/assets/research/ea2-p36-widgets-05.png": [
+    532,
+    528
+  ],
+  "/assets/research/ea2-p36-widgets-06.png": [
+    532,
+    528
+  ],
+  "/assets/research/ea2-p36-widgets-07.png": [
+    544,
+    280
+  ],
+  "/assets/research/ea2-p36-widgets-08.png": [
+    544,
+    280
+  ],
+  "/assets/research/ea2-p36-widgets-09.png": [
+    544,
+    280
+  ],
+  "/assets/research/ea2-p38-sales-dashboard-01.png": [
+    1210,
+    1577
+  ],
+  "/assets/research/ea2-p38-sales-dashboard-02.png": [
+    1512,
+    1660
+  ],
+  "/assets/research/ea2-p39-work-overview-01.png": [
+    1210,
+    1132
+  ],
+  "/assets/research/ea2-p39-work-overview-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p40-work-tasks-01.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p40-work-tasks-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p41-work-tasks-01.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p41-work-tasks-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p42-work-tasks-01.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p42-work-tasks-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p43-risk-radar-clients-01.png": [
+    1210,
+    1519
+  ],
+  "/assets/research/ea2-p43-risk-radar-clients-02.png": [
+    1210,
+    1509
+  ],
+  "/assets/research/ea2-p44-clients-01.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p44-clients-02.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p45-clients-01.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p45-clients-02.png": [
+    1210,
+    1149
+  ],
+  "/assets/research/ea2-p46-clients-01.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p46-clients-02.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p47-client-profile-01.png": [
+    1210,
+    1467
+  ],
+  "/assets/research/ea2-p47-client-profile-02.png": [
+    1512,
+    1148
+  ],
+  "/assets/research/ea2-p48-client-profile-tabs-01.png": [
+    1210,
+    919
+  ],
+  "/assets/research/ea2-p48-client-profile-tabs-02.png": [
+    1210,
+    919
+  ],
+  "/assets/research/ea2-p49-client-profile-preferences-01.png": [
+    3064,
+    1156
+  ],
+  "/assets/research/ea2-p50-client-profile-01.png": [
+    2452,
+    925
+  ],
+  "/assets/research/ea2-p51-client-profile-01.png": [
+    3064,
+    1156
+  ],
+  "/assets/research/ea2-p52-my-preferences-01.png": [
+    1512,
+    1156
+  ],
+  "/assets/research/ea2-p52-my-preferences-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p53-my-enquiries-01.png": [
+    3064,
+    1288
+  ],
+  "/assets/research/ea2-p54-enquiries-01.png": [
+    3064,
+    1288
+  ],
+  "/assets/research/ea2-p55-capture-enquiry-01.png": [
+    2452,
+    1031
+  ],
+  "/assets/research/ea2-p56-appointments-01.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p56-appointments-02.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p57-appointments-01.png": [
+    2462,
+    1032
+  ],
+  "/assets/research/ea2-p58-quotes-01.png": [
+    2462,
+    1032
+  ],
+  "/assets/research/ea2-p59-quotes-01.png": [
+    3077,
+    1289
+  ],
+  "/assets/research/ea2-p60-quotes-01.png": [
+    3064,
+    1288
+  ],
+  "/assets/research/ea2-p61-quotes-01.png": [
+    3064,
+    1288
+  ],
+  "/assets/research/ea2-p62-pieces-orders-01.png": [
+    2459,
+    1588
+  ],
+  "/assets/research/ea2-p63-delivery-01.png": [
+    1210,
+    1130
+  ],
+  "/assets/research/ea2-p63-delivery-02.png": [
+    1512,
+    1289
+  ],
+  "/assets/research/ea2-p64-invoice-01.png": [
+    1210,
+    1032
+  ],
+  "/assets/research/ea2-p64-invoice-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p65-piece-record-01.png": [
+    3064,
+    1288
+  ],
+  "/assets/research/ea2-p66-piece-record-01.png": [
+    1512,
+    1288
+  ],
+  "/assets/research/ea2-p66-piece-record-02.png": [
+    1210,
+    1519
+  ],
+  "/assets/research/ea2-p67-costing-01.png": [
+    1210,
+    1519
+  ],
+  "/assets/research/ea2-p67-costing-02.png": [
+    1512,
+    1288
+  ],
+  "/assets/research/ea2-p68-message-template-01.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p68-message-template-02.png": [
+    1210,
+    1031
+  ],
+  "/assets/research/ea2-p70-historical-iteration-01.png": [
+    3836,
+    1248
+  ],
+  "/assets/research/ea2-p71-historical-iteration-01.png": [
+    2770,
+    542
+  ],
+  "/assets/research/ea2-p71-historical-iteration-02.png": [
+    2495,
+    786
+  ],
+  "/assets/research/ea2-p72-historical-iteration-01.png": [
+    2495,
+    1664
+  ],
+  "/assets/research/ea2-p73-historical-iteration-01.png": [
+    2468,
+    1716
+  ],
+  "/assets/research/ea2-p74-historical-iteration-01.png": [
+    2452,
+    786
+  ],
+  "/assets/research/ea2-p74-historical-iteration-02.png": [
+    2432,
+    786
+  ],
+  "/assets/research/ea2-p75-historical-iteration-01.png": [
+    2452,
+    786
+  ],
+  "/assets/research/ea2-p75-historical-iteration-02.png": [
+    2452,
+    786
+  ],
+  "/assets/research/ea2-p76-historical-iteration-01.png": [
+    2452,
+    786
+  ],
+  "/assets/research/ea2-p76-historical-iteration-02.png": [
+    2452,
+    786
+  ],
+  "/assets/research/ea2-p77-historical-iteration-01.png": [
+    2452,
+    786
+  ],
+  "/assets/research/pitch-bud.jpg": [
+    483,
+    299
+  ],
+  "/assets/research/pitch-rose.jpg": [
+    537,
+    332
+  ],
+  "/assets/research/pitch-thorn.jpg": [
+    537,
+    332
+  ]
+}
